@@ -2,15 +2,22 @@
 
 Queues for the public Telegram channel **@VTE_PROPHYLAXIS**: short, source-verified
 explainers on venous thromboembolism (VTE) prophylaxis decisions, posted by the
-channel owner's worker from this repository's queues.
+the posting worker in this repository (`.github/workflows/`) from these queues.
 
 ## Posting schedule (Riyadh time)
 
 - Videos post four times a day: **01:15, 07:15, 13:15 and 19:15**, one queued
-  video per slot, first unposted entry first.
-- The posting worker and any Telegram bot token are owned and operated by the
-  channel owner. They are not in this repository and must never be committed
-  here. Writers only append queue entries; they never post to Telegram.
+  video per slot, first unposted entry first (`post-video.yml`).
+- Cards post four times a day: **04:15, 10:15, 16:15 and 22:15**, first
+  unposted entry first (`post-card.yml`).
+- The posting worker runs in GitHub Actions from this repository. It reads
+  the bot token from the `TELEGRAM_BOT_TOKEN` repository secret; the token
+  value is never committed here. The bot must be an administrator of
+  @VTE_PROPHYLAXIS with permission to post messages. Writers only append
+  queue entries; they never post to Telegram themselves.
+- An empty queue is a clean no-op: the worker exits successfully without
+  posting. After a successful post it marks the entry `posted`, `posted_at`,
+  and `message_id` and commits that state back.
 
 ## Queue files
 
