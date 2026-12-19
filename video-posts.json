@@ -1,8 +1,13 @@
-[
+{
+ "channel": "@VTE_PROPHYLAXIS",
+ "posts": [
   {
-    "id": "2026-12-19-acutely-ill-medical-minimum-7-days-lmwh",
-    "caption": "Acutely ill medical patients: minimum 7 days, LMWH first.\n- Offer pharmacological VTE prophylaxis for a minimum of 7 days to acutely ill medical patients whose risk of VTE outweighs their risk of bleeding.\n- Use LMWH as first-line treatment; if LMWH is contraindicated, use fondaparinux sodium.\n- In renal impairment, choose either LMWH or unfractionated heparin (UFH), reducing the dose if needed based on multidisciplinary or senior opinion, or locally agreed protocols.\nSource: National Institute for Health and Care Excellence (NICE). Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism. NICE guideline NG89, 2018 (recommendations amended 2021). https://www.nice.org.uk/guidance/ng89/chapter/recommendations\nIs the 7-day minimum built into your prescription? What do you use when LMWH is contraindicated?",
-    "video_url": "https://drive.google.com/uc?id=1zE7LCOf70Wnes5DOL2npvJTGZ5pd2YWb&export=download",
-    "posted": false
+   "id": "2026-12-19-acutely-ill-medical-minimum-7-days-lmwh",
+   "caption": "Acutely ill medical patients: minimum 7 days, LMWH first.\n- Offer pharmacological VTE prophylaxis for a minimum of 7 days to acutely ill medical patients whose risk of VTE outweighs their risk of bleeding.\n- Use LMWH as first-line treatment; if LMWH is contraindicated, use fondaparinux sodium.\n- In renal impairment, choose either LMWH or unfractionated heparin (UFH), reducing the dose if needed based on multidisciplinary or senior opinion, or locally agreed protocols.\nSource: National Institute for Health and Care Excellence (NICE). Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism. NICE guideline NG89, 2018 (recommendations amended 2021). https://www.nice.org.uk/guidance/ng89/chapter/recommendations\nIs the 7-day minimum built into your prescription? What do you use when LMWH is contraindicated?",
+   "video_url": "https://drive.google.com/uc?id=1zE7LCOf70Wnes5DOL2npvJTGZ5pd2YWb&export=download",
+   "posted": true,
+   "posted_at": "2026-12-19T16:51:06Z",
+   "message_id": 3
   }
-]
+ ]
+}
