@@ -1,9 +1,14 @@
-[
+{
+ "channel": "@VTE_PROPHYLAXIS",
+ "posts": [
   {
-    "id": "2026-12-19-assess-vte-bleeding-risk-admission",
-    "caption": "Assess VTE and bleeding risk on admission.\n- Assess all medical, surgical and trauma patients as soon as possible after admission or by first consultant review; in A&E if not admitted within 12 hours, using a published, validated tool.\n- Balance individual VTE risk against bleeding risk when deciding on pharmacological thromboprophylaxis, and reassess at consultant review or if the clinical condition changes.\nSource: National Institute for Health and Care Excellence (NICE). Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism. NICE guideline NG89, 2018 (recommendations amended 2021). https://www.nice.org.uk/guidance/ng89/chapter/recommendations\nIs VTE and bleeding risk assessed for every admission on your unit? When do you reassess?",
-    "image_url": "https://drive.google.com/uc?id=1OyGsrGCVZA7Kp-J7Go5f2RbpAlEwErTw&export=download",
-    "posted": false,
-    "source": "muse"
+   "id": "2026-12-19-assess-vte-bleeding-risk-admission",
+   "caption": "Assess VTE and bleeding risk on admission.\n- Assess all medical, surgical and trauma patients as soon as possible after admission or by first consultant review; in A&E if not admitted within 12 hours, using a published, validated tool.\n- Balance individual VTE risk against bleeding risk when deciding on pharmacological thromboprophylaxis, and reassess at consultant review or if the clinical condition changes.\nSource: National Institute for Health and Care Excellence (NICE). Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism. NICE guideline NG89, 2018 (recommendations amended 2021). https://www.nice.org.uk/guidance/ng89/chapter/recommendations\nIs VTE and bleeding risk assessed for every admission on your unit? When do you reassess?",
+   "image_url": "https://drive.google.com/uc?id=1OyGsrGCVZA7Kp-J7Go5f2RbpAlEwErTw&export=download",
+   "posted": true,
+   "source": "muse",
+   "posted_at": "2026-12-19T09:52:04Z",
+   "message_id": 2
   }
-]
+ ]
+}
