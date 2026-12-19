@@ -1,0 +1,25 @@
+name: post-card
+
+on:
+  schedule:
+    - cron: '15 1,7,13,19 * * *'    # 04:15, 10:15, 16:15, 22:15 Riyadh (3 h off the video slots)
+  workflow_dispatch:
+
+concurrency:
+  group: post-card
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post next pending card to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT: '@VTE_PROPHYLAXIS'
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/post_next.py
