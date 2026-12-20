@@ -1,18 +1,15 @@
 import json, re, sys, time, urllib.parse, urllib.request
 
 PMID_RE = re.compile(r'PMID[:\s#]*((?:\d[\s\-]*){5,9}\d)', re.I)
-DOI_RE = re.compile(r'10\.\d{4,9}/[^\s,\)\]\"<>]+', re.I)
+DOI_RE = re.compile(r'10\.\d{4,9}/[^\s,\]\"<>]+', re.I)
 
 
 def _get(url, timeout=30):
-    req = urllib.request.Request(url, headers={'User-Agent': 'OncoDocAcademy-vte-cards/1.0 (mailto:oncodocacademy@gmail.com)'})
+    req = urllib.request.Request(url, headers={'User-Agent': 'OncoDocAcademy-oncology-cards/1.0 (mailto:oncodocacademy@gmail.com)'})
     return urllib.request.urlopen(req, timeout=timeout).read().decode('utf-8', 'replace')
 
 
 def verify_caption(caption):
-    # DOI/PMID identifiers are verified when present. Guideline sources
-    # without one (e.g. NICE, CBAHI PC.26, the SGH VTE form) are not a
-    # failure on absence alone; an unresolvable DOI/PMID still fails.
     problems = []
     pmids = []
     for m in PMID_RE.finditer(caption):
@@ -21,7 +18,9 @@ def verify_caption(caption):
             pmids.append(p)
     dois = []
     for m in DOI_RE.finditer(caption):
-        d = m.group(0).rstrip(').,;:\u2014-').lower()
+        d = m.group(0).rstrip('.,;:\u2014-').lower()
+        while d.endswith(')') and d.count(')') > d.count('('):
+            d = d[:-1].rstrip('.,;:\u2014-')
         if d not in dois:
             dois.append(d)
     for p in pmids:
