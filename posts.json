@@ -41,8 +41,10 @@
    "id": "2026-12-20-vte-prophylaxis-ambulatory-khorana",
    "caption": "Ambulatory cancer patients starting chemotherapy with a Khorana score ≥2: 6 months of thromboprophylaxis with a DOAC or LMWH halved VTE (RR 0.51, 0.34–0.67; NNT 25) with no significant overall increase in major bleeding (NNH 1000); the DOAC trials carried a 1% absolute bleeding excess (NNH 100), the absolute benefit is twice as large at Khorana ≥3 as at 2, and mortality was unchanged. Bosch et al., Blood Adv 2020;4:5215-5225 · doi:10.1182/bloodadvances.2020003115 · PMID 33104795.",
    "image_url": "https://drive.google.com/uc?export=download&id=1IIes7efa-c3VKngyqulTS36Im_Y84els",
-   "posted": false,
-   "source": "crosspost"
+   "posted": true,
+   "source": "crosspost",
+   "posted_at": "2026-12-20T13:59:52Z",
+   "message_id": 10
   },
   {
    "id": "2026-12-20-elective-spinal-surgery-mechanical-30-days",
