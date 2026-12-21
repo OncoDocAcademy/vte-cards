@@ -50,10 +50,27 @@ its contents.
       citation/disclaimer at least 38 px; render checked for clipping.
 - [ ] Media hosted on Drive; direct-download link verified to return the
       PNG bytes unauthenticated, size matching the local file.
-- [ ] Caption is at most 1024 characters, has no hashtags, and its only
-      link is the source.
+- [ ] Caption is at most 1024 characters, has no hashtags, its only links are the source and the standard links footer (below), and it ends with that footer block verbatim.
 - [ ] Entry appended at the end of `posts.json` with `posted: false` and
       `source: "muse"`, using exactly one of `image` / `image_url`.
 - [ ] Commit is at least 45 minutes clear of the next posting slot and not
       in the same minute as another commit to this repository.
 - [ ] Queue validation passes and the committed entry reads back correctly.
+
+## Caption and standard links footer
+
+Append this footer block verbatim as the last lines of every card and video caption, after a blank
+line. Copy it character for character; do not reword, reorder, shorten or drop a link.
+
+```
+Follow OncoDoc:
+Telegram: https://t.me/OncoDoc_Academy · https://t.me/VTE_PROPHYLAXIS · https://t.me/Jobs_adds
+WhatsApp: https://whatsapp.com/channel/0029Vb96eYy90x2uva4hAB37 · https://whatsapp.com/channel/0029Vb9zzDzGE56uGMzBiW29
+Instagram: https://www.instagram.com/oncodocacademy/ · https://www.instagram.com/notice_it_early/
+Facebook: https://www.facebook.com/1520984031100125 · https://www.facebook.com/1491948057335710
+```
+
+Every caption ends with the standard links footer (the block above); keep the whole caption within
+the platform limit — if it exceeds 1024 characters, shorten the prose, never the footer. The footer
+is 424 characters (426 with the blank line before it), so the takeaways, source and questions must
+fit in about 598 characters.

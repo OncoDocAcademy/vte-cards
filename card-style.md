@@ -82,4 +82,23 @@ Append to `posts.json` only, never edit or reorder an existing entry:
 Media is normally hosted on Google Drive (see README, Media hosting), so use `image_url` with a
 verified direct-download link. A repository-local `image` (`cards/<id>.png`) may be used only if a
 binary commit route is verified in that run. Use exactly one of `image` and `image_url`.
-Caption maximum 1024 characters, no hashtags, only link is the source.
+Caption maximum 1024 characters, no hashtags; the only links are the source and the standard links
+footer below.
+
+### Standard links footer
+
+Append this footer block verbatim as the last lines of every card and video caption, after a blank
+line. Copy it character for character; do not reword, reorder, shorten or drop a link.
+
+```
+Follow OncoDoc:
+Telegram: https://t.me/OncoDoc_Academy · https://t.me/VTE_PROPHYLAXIS · https://t.me/Jobs_adds
+WhatsApp: https://whatsapp.com/channel/0029Vb96eYy90x2uva4hAB37 · https://whatsapp.com/channel/0029Vb9zzDzGE56uGMzBiW29
+Instagram: https://www.instagram.com/oncodocacademy/ · https://www.instagram.com/notice_it_early/
+Facebook: https://www.facebook.com/1520984031100125 · https://www.facebook.com/1491948057335710
+```
+
+Every caption ends with the standard links footer (the block above); keep the whole caption within
+the platform limit — if it exceeds 1024 characters, shorten the prose, never the footer. The footer
+is 424 characters (426 with the blank line before it), so the rest of the caption has about 598
+characters.
