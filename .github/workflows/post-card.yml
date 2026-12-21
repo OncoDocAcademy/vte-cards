@@ -2,7 +2,7 @@ name: post-card
 
 on:
   schedule:
-    - cron: '15 1,7,13,19 * * *'    # 04:15, 10:15, 16:15, 22:15 Riyadh (3 h off the video slots)
+    - cron: '*/15 * * * *'    # every 15 min; post_next.py posts only when the head entry's slot is due
   workflow_dispatch:
 
 concurrency:

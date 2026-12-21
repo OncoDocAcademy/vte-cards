@@ -2,10 +2,7 @@ name: post-video
 
 on:
   schedule:
-    - cron: '15 22 * * *'   # 01:15 Riyadh
-    - cron: '15 4 * * *'    # 07:15 Riyadh
-    - cron: '15 10 * * *'   # 13:15 Riyadh
-    - cron: '15 16 * * *'   # 19:15 Riyadh
+    - cron: '*/15 * * * *'    # every 15 min; post_next_video.py posts only when the head entry's slot is due
   workflow_dispatch:
 
 concurrency:
