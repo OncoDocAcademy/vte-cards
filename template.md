@@ -1,42 +1,41 @@
-# VTE prophylaxis card template
+# VTE prophylaxis card template (mobile-book edition)
 
-Use with `card-style.md`. Canvas 1080 x 1350 px, margins and colours as
-specified there (burgundy family). Fill every field from the source opened
-for this card; delete a field rather than inventing its contents.
+Use with `card-style.md` (version 2, 2026-12-21). Canvas 1080 px wide, height free,
+white ground, margins and colours as specified there (burgundy accent). Fill every
+field from the source opened for this card; delete a field rather than inventing
+its contents.
 
 ## Fields
 
-- Eyebrow: `VTE PROPHYLAXIS - <SETTING / POPULATION>`
-- Title (max 3 lines, 64-76 px bold):
-  `<One VTE decision or the single main finding>`
-- Context line (38-42 px):
-  `<Population / setting / source type. Label guideline recommendation,
-  expert consensus, abstract-only, or local guidance (CBAHI PC.26 / SGH VTE
-  form) as applicable.>`
-- Takeaway 1: `<Claim> - <effect size, interval, comparator, time point>`
-- Takeaway 2: `<Claim> - <effect size, interval, comparator, time point>`
-- Takeaway 3 (optional): `<Bleeding / harm outcome, or limitation>`
-- Takeaway 4 (optional): `<Claim, harm, or limitation>`
-- Practice strip (burgundy, white text, max 2 lines):
-  `<What to do in practice, at the source's own strength of language>`
-- Source footer (28-32 px, max 2 lines):
-  `<Guideline body or authors>. <Title / journal>. <Year>. DOI: <doi>.
-  PMID: <pmid>.` (omit identifiers the source does not have; never invent
-  one)
+- Kicker: `VTE PROPHYLAXIS · <SETTING / POPULATION>`
+- Title (two lines, 72-78 px bold): `<One VTE decision or the single main finding>`
+- Deck (34 px): `<Population / setting / source type. Label guideline recommendation,
+  expert consensus, abstract-only, or local guidance (CBAHI PC.26 / SGH VTE form)
+  as applicable.>`
+- Optional number panel: `<The one number that decides the card>` + `<claim with its
+  interval or recommendation grade>` + source line.
+- Panel 01: `<Heading>` + 2-4 bold lead-in items + `<source line>`
+- Panel 02: `<Heading>` + 2-4 bold lead-in items + `<source line>`
+- Panel 03 (optional): `<Heading>` + 2-4 bold lead-in items + `<source line>`
+- Panel 04 (optional): `<Heading>` + 2-4 bold lead-in items + `<source line>`
+- Footer (36 px minimum): `<Authors or guideline body>. <Title / journal>. <Year>.
+  DOI: <doi>. PMID: <pmid>.` (omit identifiers the source does not have; never invent
+  one), then the disclaimer and caveats, then the date verified.
 
 ## Geometry
 
-- Eyebrow baseline near y=110.
-- Title block starts near y=150; allow up to 250 px.
-- Context line below the title with 28 px clearance.
-- Takeaway panels: full width inside the 72 px margins, 24 px gaps, at
-  least 28 px internal padding. Two panels may sit side by side only if each
-  stays at least 430 px wide and body text stays at or above 36 px.
-- Practice strip: full width inside the margins, at least 120 px tall,
-  32 px clearance from the panel above it.
-- Source footer: bottom-aligned inside the 56 px bottom margin.
-- If the content does not fit at the minimum sizes, cut a takeaway. Never
-  shrink body text below 32 px or move text into the safe margin.
+- Kicker at the top inside the 60 px top margin, one line.
+- Title starts 20 px below the kicker; allow two lines at 72 px.
+- Deck below the title with 16 px clearance; two lines at 34 px.
+- Number panel (if used): full width inside the 72 px margins, 28 px internal padding.
+- Panels: full width inside the 72 px margins, 22 px apart, 28 px internal padding,
+  28 px radius. One column only; no side-by-side boxes.
+- Panel heading: 38 px burgundy number + 44 px bold black title; body 34 px,
+  line-height 1.33; source line 29 px grey.
+- Footer: 2 px rule, then "SOURCE", citation and disclaimer at 36 px; bottom padding
+  52 px. Check the PDF is one page and the footer is complete.
+- If the content does not fit: cut a panel or cut rows. Never shrink body text below
+  34 px or the citation and disclaimer below 36 px, and never move text into the margin.
 
 ## Pre-commit checklist
 
@@ -47,7 +46,8 @@ for this card; delete a field rather than inventing its contents.
       for digit; recommendation strength not upgraded.
 - [ ] Consensus / abstract-only / local guidance labelled honestly; no
       patient data.
-- [ ] PNG is exactly 1080 x 1350 and readable at phone size.
+- [ ] PNG is 1080 px wide, readable at phone size, body at least 34 px and
+      citation/disclaimer at least 36 px; render checked for clipping.
 - [ ] Media hosted on Drive; direct-download link verified to return the
       PNG bytes unauthenticated, size matching the local file.
 - [ ] Caption is at most 1024 characters, has no hashtags, and its only
