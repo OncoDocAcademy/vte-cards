@@ -1,76 +1,64 @@
-# VTE prophylaxis card style
+# VTE prophylaxis card: the mobile-book style (version 2)
 
-Version 1, created 2026-12-19 when the `vte-cards` repository was
-bootstrapped. No reference image or earlier style guide existed, so this file
-defines the house look for @VTE_PROPHYLAXIS until the owner replaces it with
-a reference of their own. See `reference/README.md`.
-
-The layout system follows the OncoDocAcademy card style, but the colour
-family is deliberately different so VTE cards are recognisable at a glance in
-a feed: deep burgundy/red accents instead of teal/amber.
+**Dated note, 2026-12-21:** version 2 replaces the 1080 x 1350 burgundy card. Dr Ehab said the cards
+are not readable on a phone and asked for the "One Disease a Day" mobile-book look he sent
+(inbox/2026-12-21/OneDiseaseADay-01-cardiology-2.pdf, pages 3-6). The layout, type sizes and panel
+rules follow the oncology card style (OncoDocAcademy/oncology-cards, card-style.md version 2). VTE
+cards keep their burgundy accent `#7F1D2D` so they stay recognisable beside the oncology cards.
+First card built this way: the Khorana ambulatory-prophylaxis card sample
+(2026-12-20-vte-prophylaxis-ambulatory-khorana-mobile/). Cards already posted are not rebuilt unless
+asked.
 
 ## Canvas
 
-- 1080 x 1350 px PNG (4:5), sRGB.
-- Safe margin: 72 px on the left and right, 64 px at the top, 56 px at the
-  bottom. No text or essential graphic inside the safe margin.
-- Background: warm off-white `#FBF6F3`.
-- Ink: near-black plum `#2B1220`.
-- Primary accent: deep burgundy `#7F1D2D`.
-- Secondary accent: muted rose `#C0566B`, used sparingly for one highlight
-  or rule. Never use bright alarm red for routine content; reserve strong
-  red emphasis for a genuine safety warning in the source.
-- Muted text: `#6B5A63`.
-- Panel fill: white `#FFFFFF` with a 2 px `#E8DAD6` border and 28 px radius.
-- Bottom practice strip: burgundy `#7F1D2D` fill with white text.
+- Portrait, 1080 px wide, height free (one tall image; typically 2400-3600 px tall). One image per
+  queue entry: `posts.json` takes a single `image` or `image_url`, so do not plan a multi-image post.
+- White ground `#FFFFFF`. Margins: 72 px left and right, 60 px top, 52 px bottom. Nothing inside the
+  margins except the footer rule across the text column.
+- Readable on a phone without zooming: body text never below 34 px at 1080 wide, citation and
+  disclaimer never below 36 px. If content does not fit, cut to the deciding claims; do not shrink
+  the type.
 
-## Typography
+## Top to bottom
 
-- Sans-serif throughout (Noto Sans, DejaVu Sans, or a metric-compatible
-  equivalent available to the renderer).
-- Eyebrow / kicker: 30-34 px, bold, letter-spaced, uppercase, burgundy.
-- Title: 64-76 px, bold, line height 1.08, at most three lines. State the
-  VTE decision or the single main finding; do not use a vague headline.
-- Body: 38-44 px, regular, line height 1.25. Minimum rendered size 32 px.
-- Numbers that carry the result: 54-72 px bold, in ink or burgundy, with the
-  unit, denominator, and comparator immediately beside them.
-- Source footer: 28-32 px muted text, at most two lines.
-
-## Layout, top to bottom
-
-1. Eyebrow: `VTE PROPHYLAXIS` plus the setting or population, for example
-   `VTE PROPHYLAXIS - SURGICAL INPATIENTS`.
-2. Title: one clear VTE decision or finding.
-3. One short context line: population, setting, and source type, labelled
-   honestly (for example guideline recommendation, expert consensus,
-   abstract-only, or local guidance where that is what the source is).
-4. Two to four takeaway panels or rows. Each takeaway is one claim. Put the
-   effect size, interval, and comparator together; never show a percentage
-   without its denominator or time point when the source gives one. Show
-   bleeding/harm outcomes alongside benefit when the source reports them.
-5. A bottom practice strip in burgundy with white text: what to do in
-   practice, at the source's own strength of language (for example "we
-   recommend" versus "we suggest" versus "consider").
-6. Source footer: guideline body or authors, title/journal, year, and DOI
-   and/or PMID in full where the source has them.
+1. **Kicker**: burgundy `#7F1D2D`, bold, uppercase, letter-spaced, 28-31 px, one line:
+   "VTE PROPHYLAXIS · AMBULATORY CANCER".
+2. **Title**: bold black sans-serif, 72-78 px, line-height 1.05-1.08, two lines: the VTE decision or
+   finding ("Ambulatory chemotherapy / prophylaxis at Khorana ≥2?").
+3. **Deck**: 34 px, source, population and evidence type ("Meta-analysis of 6 randomised trials ...
+   Blood Adv 2020"); label guideline, consensus, abstract-only or local guidance honestly.
+4. **Optional number panel**: pale rose `#F7ECEE`, 28 px radius, one large burgundy number
+   (130-150 px) with a short unit, a bold dark-burgundy line carrying the claim with its interval or
+   grade, and a grey source line.
+5. **Numbered panels**: 2 to 4 light-grey `#F4F5F7` panels, 28 px radius, 28-36 px inner padding,
+   22-26 px apart. Each has a red-burgundy number (38 px) + bold black heading (44 px), body 34 px
+   with bold lead-ins ("Low:", "High risk:", "Major bleeding:"), 2-4 items, about 40-70 words, and
+   a grey 29 px source line at the foot ("NICE NG89 · Recommendation 1.6.2").
+6. **Footer**: 2 px rule `#D9DCE1`, burgundy "SOURCE" label, full citation at 36 px with DOI/PMID
+   where the source has them, then disclaimer and caveats at 36 px ending with the date verified.
 
 ## Content rules
 
-- Sources are restricted to CHEST, ASH, NICE, ACCP, ESAIC, CBAHI PC.26, or
-  the SGH VTE form, opened in the same run as the card is written.
-- Every number, claim, and interval comes from that source, digit for digit.
-  Do not round a result into a stronger claim, and do not upgrade the
-  strength of a recommendation.
-- Label consensus, abstract-only, and local guidance (CBAHI PC.26, SGH VTE
-  form) as what they are, on the card and in the caption. Local guidance
-  must not be presented as international guideline evidence.
+- Sources are restricted to CHEST, ASH, NICE, ACCP, ESAIC, CBAHI PC.26, or the SGH VTE form, opened
+  in the same run as the card is written.
+- Every number, claim and interval comes from that source, digit for digit. Do not round a result
+  into a stronger claim and do not upgrade the strength of a recommendation ("consider" stays
+  "consider"; "offer" stays "offer").
+- Bleeding or harm outcomes stay beside the benefit when the source reports them.
+- Label consensus, abstract-only and local guidance (CBAHI PC.26, SGH VTE form) as what they are,
+  on the card and in the caption. Local guidance is not presented as international guideline
+  evidence.
 - No patient data, ever. No stock imagery of identifiable patients.
-- Diagrams must be original and must not imply a mechanism or magnitude the
-  source does not support. Prefer simple bars, timelines, and icons over
-  decorative imagery.
-- Colour is never the only encoding: pair it with a label, shape, or
-  position. Check contrast at phone size, held in one hand, before
-  committing; burgundy on off-white and white on burgundy must stay legible.
+- No tables wider than three columns, no forest plots or whisker charts; write intervals as text.
+- Colour is never the only encoding: pair it with a label, shape or position. Check contrast at
+  phone size before committing.
+
+## What stays true
+
+Every printed number is in the source read that run; recommendation strength is the source's own;
+the full citation with DOI/PMID is on the card where the source has them; the disclaimer and the
+date verified are printed; no patient identifiers. The verification gate in `template.md` is
+unchanged and still runs before delivery.
 
 ## Queue entry
 
@@ -86,8 +74,7 @@ Append to `posts.json` only, never edit or reorder an existing entry:
 }
 ```
 
-Media is normally hosted on Google Drive (see README, Media hosting), so use
-`image_url` with a verified direct-download link. A repository-local
-`image` (`cards/<id>.png`) may be used only if a binary commit route is
-verified in that run. Use exactly one of `image` and `image_url`.
+Media is normally hosted on Google Drive (see README, Media hosting), so use `image_url` with a
+verified direct-download link. A repository-local `image` (`cards/<id>.png`) may be used only if a
+binary commit route is verified in that run. Use exactly one of `image` and `image_url`.
 Caption maximum 1024 characters, no hashtags, only link is the source.
