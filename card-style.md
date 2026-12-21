@@ -1,6 +1,8 @@
 # VTE prophylaxis card: the mobile-book style (version 2)
 
-**Dated note, 2026-12-21:** version 2 replaces the 1080 x 1350 burgundy card. Dr Ehab said the cards
+**Dated note, 2026-12-21 (rev 2 later same day):** canvas widened from 1080 to 1440 px at a 9:19.5
+ratio after Dr Ehab asked to increase the width and remove the black side bars on a phone; type and
+padding scaled to match. Version 2 replaces the 1080 x 1350 burgundy card. Dr Ehab said the cards
 are not readable on a phone and asked for the "One Disease a Day" mobile-book look he sent
 (inbox/2026-12-21/OneDiseaseADay-01-cardiology-2.pdf, pages 3-6). The layout, type sizes and panel
 rules follow the oncology card style (OncoDocAcademy/oncology-cards, card-style.md version 2). VTE
@@ -11,31 +13,34 @@ asked.
 
 ## Canvas
 
-- Portrait, 1080 px wide, height free (one tall image; typically 2400-3600 px tall). One image per
-  queue entry: `posts.json` takes a single `image` or `image_url`, so do not plan a multi-image post.
-- White ground `#FFFFFF`. Margins: 72 px left and right, 60 px top, 52 px bottom. Nothing inside the
+- Portrait, 1440 px wide, sized to a phone screen: width/height about 9:19.5 (a 1440-wide card lands
+  at 3080-3120 px tall). One tall image, white ground, filling the phone width with no side bars when
+  the phone fits it. One image per queue entry: `posts.json` takes a single `image` or `image_url`,
+  so do not plan a multi-image post.
+- White ground `#FFFFFF`. Margins: 77 px left and right, 64 px top, 56 px bottom. Nothing inside the
   margins except the footer rule across the text column.
-- Readable on a phone without zooming: body text never below 34 px at 1080 wide, citation and
-  disclaimer never below 36 px. If content does not fit, cut to the deciding claims; do not shrink
-  the type.
+- Readable on a phone without zooming: body text 36 px at 1440 wide (never below 36 px), citation and
+  disclaimer 38 px, panel source lines 31 px. If content does not fit the 9:19.5 canvas, cut to the
+  deciding claims; do not shrink the type.
 
 ## Top to bottom
 
-1. **Kicker**: burgundy `#7F1D2D`, bold, uppercase, letter-spaced, 28-31 px, one line:
+1. **Kicker**: burgundy `#7F1D2D`, bold, uppercase, letter-spaced, 30-33 px, one line:
    "VTE PROPHYLAXIS · AMBULATORY CANCER".
-2. **Title**: bold black sans-serif, 72-78 px, line-height 1.05-1.08, two lines: the VTE decision or
+2. **Title**: bold black sans-serif, 77-83 px, line-height 1.05-1.08, two lines: the VTE decision or
    finding ("Ambulatory chemotherapy / prophylaxis at Khorana ≥2?").
-3. **Deck**: 34 px, source, population and evidence type ("Meta-analysis of 6 randomised trials ...
+3. **Deck**: 36 px, source, population and evidence type ("Meta-analysis of 6 randomised trials ...
    Blood Adv 2020"); label guideline, consensus, abstract-only or local guidance honestly.
-4. **Optional number panel**: pale rose `#F7ECEE`, 28 px radius, one large burgundy number
-   (130-150 px) with a short unit, a bold dark-burgundy line carrying the claim with its interval or
+4. **Optional number panel**: pale rose `#F7ECEE`, 30 px radius, one large burgundy number
+   (140-150 px) with a short unit, a bold dark-burgundy line carrying the claim with its interval or
    grade, and a grey source line.
-5. **Numbered panels**: 2 to 4 light-grey `#F4F5F7` panels, 28 px radius, 28-36 px inner padding,
-   22-26 px apart. Each has a red-burgundy number (38 px) + bold black heading (44 px), body 34 px
+5. **Numbered panels**: 2 to 4 light-grey `#F4F5F7` panels, 30 px radius, 30-38 px inner padding,
+   24-28 px apart. Each has a red-burgundy number (41 px) + bold black heading (47 px), body 36 px
    with bold lead-ins ("Low:", "High risk:", "Major bleeding:"), 2-4 items, about 40-70 words, and
-   a grey 29 px source line at the foot ("NICE NG89 · Recommendation 1.6.2").
-6. **Footer**: 2 px rule `#D9DCE1`, burgundy "SOURCE" label, full citation at 36 px with DOI/PMID
-   where the source has them, then disclaimer and caveats at 36 px ending with the date verified.
+   a grey 31 px source line at the foot ("NICE NG89 · Recommendation 1.6.2").
+6. **Footer**: 2 px rule `#D9DCE1`, burgundy "SOURCE" label at 28 px, full citation at 38 px with
+   DOI/PMID where the source has them, then disclaimer and caveats at 38 px ending with the date
+   verified.
 
 ## Content rules
 

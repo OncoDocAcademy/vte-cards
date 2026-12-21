@@ -63,7 +63,7 @@ media-field checks.
 
 - Exactly one of `image` (`cards/<id>.png`, a file in this repository) or
   `image_url` (a verified direct-download link).
-- Card spec: 1080 x 1350 PNG built to `card-style.md` / `template.md`.
+- Card spec: 1440 px wide, about 9:19.5, mobile-book PNG built to `card-style.md` (version 2) / `template.md`.
 - Add a card only when fewer than 4 unposted cards are waiting.
 - Commit message: `Add card <id> (muse)`.
 
@@ -104,7 +104,7 @@ back byte-identical.
 ## Files
 
 - `video-posts.json` — video queue; `posts.json` — card queue.
-- `card-style.md` — VTE card house style v1; `template.md` — fill-in template.
+- `card-style.md` — VTE card house style, version 2 (mobile book, 1440 px); `template.md` — fill-in template.
 - `reference/README.md` — note on the (absent) original style reference.
 - `.github/scripts/validate_queues.py` — queue shape and append-only checks.
 - `cards/` and `videos/` — repository-local media, if a binary route is ever
