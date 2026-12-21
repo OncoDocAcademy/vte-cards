@@ -87,18 +87,13 @@ footer below.
 
 ### Standard links footer
 
-Append this footer block verbatim as the last lines of every card and video caption, after a blank
-line. Copy it character for character; do not reword, reorder, shorten or drop a link.
+Append this footer line verbatim as the last line of every card and video caption, after a blank
+line. Copy it character for character; do not reword or drop the link. It points to the OncoDoc
+Academy links page, which lists all nine channels (Telegram, WhatsApp, Instagram, Facebook).
 
 ```
-Follow OncoDoc:
-Telegram: https://t.me/OncoDoc_Academy · https://t.me/VTE_PROPHYLAXIS · https://t.me/Jobs_adds
-WhatsApp: https://whatsapp.com/channel/0029Vb96eYy90x2uva4hAB37 · https://whatsapp.com/channel/0029Vb9zzDzGE56uGMzBiW29
-Instagram: https://www.instagram.com/oncodocacademy/ · https://www.instagram.com/notice_it_early/
-Facebook: https://www.facebook.com/1520984031100125 · https://www.facebook.com/1491948057335710
+All links: [[page-link-YLXE]]
 ```
 
-Every caption ends with the standard links footer (the block above); keep the whole caption within
-the platform limit — if it exceeds 1024 characters, shorten the prose, never the footer. The footer
-is 424 characters (426 with the blank line before it), so the rest of the caption has about 598
-characters.
+Every caption ends with this links footer; keep the whole caption within the platform limit — if it
+exceeds 1024 characters, shorten the prose, never drop the footer.
