@@ -82,7 +82,7 @@ Append to `posts.json` only, never edit or reorder an existing entry:
 Media is normally hosted on Google Drive (see README, Media hosting), so use `image_url` with a
 verified direct-download link. A repository-local `image` (`cards/<id>.png`) may be used only if a
 binary commit route is verified in that run. Use exactly one of `image` and `image_url`.
-Caption maximum 1024 characters, no hashtags; the only links are the source and the standard links
+Caption maximum 1024 characters, no hashtags; the only links are the source and the links
 footer below.
 
 ### Standard links footer
@@ -92,8 +92,10 @@ line. Copy it character for character; do not reword or drop the link. It points
 Academy links page, which lists all nine channels (Telegram, WhatsApp, Instagram, Facebook).
 
 ```
-All links: [[page-link-YLXE]]
+All links: https://oncodocacademy.github.io/
 ```
 
 Every caption ends with this links footer; keep the whole caption within the platform limit — if it
-exceeds 1024 characters, shorten the prose, never drop the footer.
+exceeds 1024 characters, shorten the prose, never drop the footer. The footer is 44 characters (46
+with the blank line before it), so the rest of the caption has about 978 characters. The links page
+at https://oncodocacademy.github.io/ lists all nine channels.

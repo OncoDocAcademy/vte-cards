@@ -96,11 +96,13 @@ back byte-identical.
   Copy it character for character; do not reword or drop the link.
 
 ```
-All links: [[page-link-ZYR7]]
+All links: https://oncodocacademy.github.io/
 ```
 
 Every caption ends with the links footer (the line above); keep the whole caption within
-the platform limit — if it exceeds 1024 characters, shorten the prose, never drop the footer.
+the platform limit — if it exceeds 1024 characters, shorten the prose, never drop the footer. The
+footer is 44 characters (46 with the blank line before it), so the rest of the caption has about 978
+characters. The links page at https://oncodocacademy.github.io/ lists all nine channels.
 
 ## Sources and accuracy
 
