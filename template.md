@@ -1,7 +1,7 @@
 # VTE prophylaxis card template (mobile-book edition)
 
-Use with `card-style.md` (version 2, rev 2, 2026-12-21). Canvas 1440 px wide at about 9:19.5,
-height free, white ground, margins and colours as specified there (burgundy accent). Fill every
+Use with `card-style.md` (version 2, rev 3, 2026-12-22: legibility pass). Canvas 1440 px wide, height free (3400-3800 px at rev 3 line-height),
+white ground, margins and colours as specified there (burgundy accent). Fill every
 field from the source opened for this card; delete a field rather than inventing
 its contents.
 
@@ -30,10 +30,11 @@ its contents.
 - Number panel (if used): full width inside the 77 px margins, 30 px radius, 30-38 px internal padding.
 - Panels: full width inside the 77 px margins, 24-28 px apart, 30-38 px internal padding,
   30 px radius. One column only; no side-by-side boxes.
-- Panel heading: 41 px burgundy number + 47 px bold black title; body 36 px,
-  line-height 1.33; source line 31 px grey.
-- Footer: 2 px rule, then "SOURCE", citation and disclaimer at 38 px; bottom padding
-  56 px. Check the PDF is one page and the footer is complete.
+- Panel heading: 41 px burgundy number + 47 px bold black `#000000` title, letter-spacing
+  normal; body 36 px weight 500, line-height 1.45-1.5, letter-spacing normal, `#111111`;
+  source line 31 px `#374151`. Panels `#F5F5F7`, no shadow or gradient.
+- Footer: 2 px rule, then "SOURCE", citation and disclaimer at 38 px, line-height 1.45; bottom
+  padding 56 px. Check the PDF is one page and the footer is complete.
 - If the content does not fit: cut a panel or cut rows. Never shrink body text below
   36 px or the citation and disclaimer below 38 px, and never move text into the margin.
 
@@ -46,8 +47,9 @@ its contents.
       for digit; recommendation strength not upgraded.
 - [ ] Consensus / abstract-only / local guidance labelled honestly; no
       patient data.
-- [ ] PNG is 1440 px wide, readable at phone size, body at least 36 px and
-      citation/disclaimer at least 38 px; render checked for clipping.
+- [ ] PNG is 1440 px wide, readable at phone size, body at least 36 px (weight 500) and
+      citation/disclaimer at least 38 px; PNG rendered sharp at 1440 px with no resampling or
+      JPEG step; render checked for clipping.
 - [ ] Media hosted on Drive; direct-download link verified to return the
       PNG bytes unauthenticated, size matching the local file.
 - [ ] Caption is at most 1024 characters, has no hashtags, its only links are the source and the links footer (below), and it ends with that footer line verbatim.
