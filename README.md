@@ -88,24 +88,19 @@ back byte-identical.
   over-long caption. Nothing truncates a caption.
 - Two or three takeaways, then the full source, then one to three questions
   for the viewer.
-- No hashtags. The only links in the caption are the source and the standard
-  links footer below.
-- Every caption ends with the standard links footer below, appended verbatim
-  as the last lines after a blank line. Copy it character for character; do
-  not reword, reorder, shorten or drop a link. The footer is 424 characters
-  (426 with the blank line before it), so the rest of the caption has about
-  598 characters.
+- No hashtags. The only links in the caption are the source and the links
+  footer below.
+- Every caption ends with the links footer below, appended verbatim as the last
+  line after a blank line: one short line pointing to the OncoDoc Academy links
+  page, which lists all nine channels (Telegram, WhatsApp, Instagram, Facebook).
+  Copy it character for character; do not reword or drop the link.
 
 ```
-Follow OncoDoc:
-Telegram: https://t.me/OncoDoc_Academy · https://t.me/VTE_PROPHYLAXIS · https://t.me/Jobs_adds
-WhatsApp: https://whatsapp.com/channel/0029Vb96eYy90x2uva4hAB37 · https://whatsapp.com/channel/0029Vb9zzDzGE56uGMzBiW29
-Instagram: https://www.instagram.com/oncodocacademy/ · https://www.instagram.com/notice_it_early/
-Facebook: https://www.facebook.com/1520984031100125 · https://www.facebook.com/1491948057335710
+All links: [[page-link-ZYR7]]
 ```
 
-Every caption ends with the standard links footer (the block above); keep the whole caption within
-the platform limit — if it exceeds 1024 characters, shorten the prose, never the footer.
+Every caption ends with the links footer (the line above); keep the whole caption within
+the platform limit — if it exceeds 1024 characters, shorten the prose, never drop the footer.
 
 ## Sources and accuracy
 
