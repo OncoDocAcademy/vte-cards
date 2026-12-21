@@ -73,6 +73,13 @@
    "slot": "2026-12-21T19:15:00+03:00",
    "posted_at": "2026-12-21T16:35:45Z",
    "message_id": 19
+  },
+  {
+   "id": "2026-12-21-acute-psychiatric-ward-prophylaxis",
+   "caption": "Acute psychiatric ward: assess VTE and bleeding risk, then consider LMWH where VTE risk outweighs bleeding.\n- Assess all acute psychiatric patients as soon as possible after admission or by first consultant review; reassess at consultant review or if their clinical condition changes.\n- Consider LMWH if VTE risk outweighs bleeding risk; consider fondaparinux sodium if LMWH is contraindicated.\n- Continue pharmacological prophylaxis until the person is no longer at increased risk of VTE.\nSource: National Institute for Health and Care Excellence (NICE). Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism. NICE guideline NG89, 2018. https://www.nice.org.uk/guidance/ng89/chapter/recommendations\nIs admission VTE assessment routine on your psychiatric ward?\n\nAll links: https://oncodocacademy.github.io/",
+   "video_url": "https://drive.google.com/uc?id=1ZhoFWvyuRnTxN4CbO0VjKigM19XRPH5c&export=download",
+   "posted": false,
+   "slot": "2026-12-22T01:15:00+03:00"
   }
  ]
 }
