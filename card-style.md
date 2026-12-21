@@ -11,33 +11,48 @@ First card built this way: the Khorana ambulatory-prophylaxis card sample
 (2026-12-20-vte-prophylaxis-ambulatory-khorana-mobile/). Cards already posted are not rebuilt unless
 asked.
 
+**Dated note, 2026-12-22 (rev 3, legibility pass):** Dr Ehab said the first card's lettering looked
+hazy ("Hazy writings not comfortable to eyes."). Changes: body text near-black `#111111` (was grey),
+title and panel headings `#000000`, source lines darker `#374151` (was `#5C6572`), panel ground
+`#F5F5F7` with no gradient and no shadow, body weight 500 (Noto Sans Medium; Nimbus Sans ships only
+regular and bold, so weight 500 needs Noto Sans first in the font stack), line-height 1.45-1.5 for
+body text, normal letter-spacing (no negative tracking), no condensed or light faces, and PNG export
+rendered sharp at 1440 px with no resampling or JPEG step. Burgundy accent `#7F1D2D` unchanged.
+
 ## Canvas
 
-- Portrait, 1440 px wide, sized to a phone screen: width/height about 9:19.5 (a 1440-wide card lands
-  at 3080-3120 px tall). One tall image, white ground, filling the phone width with no side bars when
-  the phone fits it. One image per queue entry: `posts.json` takes a single `image` or `image_url`,
-  so do not plan a multi-image post.
+- Portrait, 1440 px wide, sized to a phone screen: width/height about 9:19.5 (a 1440-wide card landed
+  at 3080-3120 px tall before rev 3; with the rev 3 body line-height 1.45-1.5 a full card lands taller,
+  about 3400-3800 px — height stays free, one column, and cut rows only if it drifts far past that).
+  One tall image, white ground, filling the phone width with no side bars when the phone fits it. One
+  image per queue entry: `posts.json` takes a single `image` or `image_url`, so do not plan a
+  multi-image post.
 - White ground `#FFFFFF`. Margins: 77 px left and right, 64 px top, 56 px bottom. Nothing inside the
   margins except the footer rule across the text column.
-- Readable on a phone without zooming: body text 36 px at 1440 wide (never below 36 px), citation and
-  disclaimer 38 px, panel source lines 31 px. If content does not fit the 9:19.5 canvas, cut to the
-  deciding claims; do not shrink the type.
+- Readable on a phone without zooming: body text 36 px at 1440 wide (never below 36 px), weight 500,
+  line-height 1.45-1.5, letter-spacing normal; citation and disclaimer 38 px; panel source lines
+  31 px `#374151`. If content does not fit the 9:19.5 canvas, cut to the deciding claims; do not
+  shrink the type, and never switch to a condensed or light face.
+- Sharp PNG export: render the vector page directly at 1440 px wide (device scale 1, no downscale or
+  resize after render), save lossless PNG, never recompress via JPEG.
 
 ## Top to bottom
 
 1. **Kicker**: burgundy `#7F1D2D`, bold, uppercase, letter-spaced, 30-33 px, one line:
    "VTE PROPHYLAXIS · AMBULATORY CANCER".
-2. **Title**: bold black sans-serif, 77-83 px, line-height 1.05-1.08, two lines: the VTE decision or
+2. **Title**: bold black (`#000000`) sans-serif, 77-83 px, line-height 1.05-1.08, letter-spacing
+   normal, two lines: the VTE decision or
    finding ("Ambulatory chemotherapy / prophylaxis at Khorana ≥2?").
-3. **Deck**: 36 px, source, population and evidence type ("Meta-analysis of 6 randomised trials ...
+3. **Deck**: 36 px `#111111`, line-height 1.45, source, population and evidence type ("Meta-analysis of 6 randomised trials ...
    Blood Adv 2020"); label guideline, consensus, abstract-only or local guidance honestly.
 4. **Optional number panel**: pale rose `#F7ECEE`, 30 px radius, one large burgundy number
    (140-150 px) with a short unit, a bold dark-burgundy line carrying the claim with its interval or
    grade, and a grey source line.
-5. **Numbered panels**: 2 to 4 light-grey `#F4F5F7` panels, 30 px radius, 30-38 px inner padding,
-   24-28 px apart. Each has a red-burgundy number (41 px) + bold black heading (47 px), body 36 px
-   with bold lead-ins ("Low:", "High risk:", "Major bleeding:"), 2-4 items, about 40-70 words, and
-   a grey 31 px source line at the foot ("NICE NG89 · Recommendation 1.6.2").
+5. **Numbered panels**: 2 to 4 `#F5F5F7` panels, 30 px radius, 30-38 px inner padding,
+   24-28 px apart. Each has a red-burgundy number (41 px) + bold black `#000000` heading (47 px),
+   letter-spacing normal, body 36 px weight 500, line-height 1.45-1.5, letter-spacing normal,
+   `#111111`, with bold lead-ins ("Low:", "High risk:", "Major bleeding:"), 2-4 items, about 40-70 words, and
+   a `#374151` 31 px source line at the foot ("NICE NG89 · Recommendation 1.6.2").
 6. **Footer**: 2 px rule `#D9DCE1`, burgundy "SOURCE" label at 28 px, full citation at 38 px with
    DOI/PMID where the source has them, then disclaimer and caveats at 38 px ending with the date
    verified.
