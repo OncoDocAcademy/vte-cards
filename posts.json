@@ -106,9 +106,11 @@
    "id": "2026-12-21-varicose-vein-surgery-90-minute-rule",
    "caption": "Varicose vein surgery: prophylaxis generally not needed under 90 minutes at low VTE risk.\n- Be aware VTE prophylaxis is generally not needed where total anaesthesia time is less than 90 minutes and the person is at low risk of VTE.\n- Consider LMWH starting 6 to 12 hours after surgery, continuing for 7 days, if total anaesthesia time is more than 90 minutes or VTE risk outweighs bleeding risk.\n- Consider anti-embolism stockings on admission if at increased VTE risk and pharmacological prophylaxis is contraindicated, until mobility is no longer significantly reduced.\nSource: National Institute for Health and Care Excellence (NICE). Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism. NICE guideline NG89, 2018. https://www.nice.org.uk/guidance/ng89/chapter/recommendations\nDo you record total anaesthesia time against the 90-minute rule?",
    "image_url": "https://drive.google.com/uc?id=1wfyQ8Fis7j06h_GakI8XKAhE1AJgTAUM&export=download",
-   "posted": false,
+   "posted": true,
    "source": "muse",
-   "slot": "2026-12-22T10:15:00+03:00"
+   "slot": "2026-12-22T10:15:00+03:00",
+   "posted_at": "2026-12-22T07:43:46Z",
+   "message_id": 24
   },
   {
    "id": "2026-12-21-antiplatelet-agents-prophylaxis-balance",
