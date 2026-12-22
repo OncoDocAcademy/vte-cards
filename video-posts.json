@@ -82,6 +82,13 @@
    "slot": "2026-12-22T01:15:00+03:00",
    "posted_at": "2026-12-21T22:29:25Z",
    "message_id": 21
+  },
+  {
+   "id": "2026-12-22-vascular-surgery-prophylaxis-minimum-7-days",
+   "caption": "Vascular surgery: consider LMWH for a minimum of 7 days; mechanical prophylaxis if drugs are contraindicated.\n- Open vascular surgery or major endovascular procedures, including endovascular aneurysm repair: consider LMWH for a minimum of 7 days if VTE risk outweighs bleeding; if drugs are contraindicated, consider mechanical prophylaxis on admission.\n- Lower limb amputation: consider LMWH for a minimum of 7 days; if drugs are contraindicated, consider intermittent pneumatic compression on the contralateral leg on admission.\nSource: National Institute for Health and Care Excellence (NICE). Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism. NICE guideline NG89, 2018. https://www.nice.org.uk/guidance/ng89/chapter/recommendations\nDoes your vascular unit start mechanical prophylaxis on admission when drugs are contraindicated?\n\nAll links: https://oncodocacademy.github.io/",
+   "video_url": "https://drive.google.com/uc?id=1l4AC2Zk4vcYPyuuZuy8gGW5PnGyBPMJ1&export=download",
+   "posted": false,
+   "slot": "2026-12-22T07:15:00+03:00"
   }
  ]
 }
