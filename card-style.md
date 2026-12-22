@@ -1,35 +1,36 @@
-# VTE prophylaxis card: the book-page style (version 3, 22 Dec 2026)
+# VTE prophylaxis card: the single-page card style (version 4, 22 Dec 2026)
 
-**Dated note, 2026-12-22 (version 3, Dr Ehab's full card spec, 09:46):** The card is now a
-fixed book page, not a tall phone sheet: 124.0 x 330.6 mm portrait (351.5 x 937.1 pt), one
-column, SVG per page converted to a vector PDF with embedded fonts and extractable text, and
-a 300 dpi PNG preview. This supersedes the 1440 px mobile book (version 2, 21 Dec) and its
-rev 3 legibility pass (22 Dec 00:12). The old 1080 x 1350 burgundy sheet and the 1440 px
-phone card are archived; cards already posted are not rebuilt unless asked. VTE cards keep
-their burgundy accent `#7F1D2D` so they stay recognisable beside the oncology cards. First
-cards rebuilt in this style: vte-cards/2026-12-20-vte-prophylaxis-ambulatory-khorana-mobile/
-and oncology-cards/2026-12-21-tls-risk-stratification-rasburicase-mobile/.
+**Dated note, 2026-12-22 (version 4, single page 1440 x 2560):** Dr Ehab asked for shorter,
+wider cards. The card is now one fixed page: **121.9 x 216.7 mm portrait (1440 x 2560 px at
+300 dpi = 345.6 x 614.4 pt)**, one page per card, never two. This supersedes the tall book
+page of version 3 (124.0 x 330.6 mm, 22 Dec 09:46), the 1440 px mobile book (version 2, 21
+Dec) and its rev 3 legibility pass, and the old 1080 x 1350 burgundy sheet. The look of the
+page is unchanged (white ground, burgundy accent kicker, navy title, big number band, one
+light panel, footer citation and disclaimer): only the page is shorter and wider, so content
+must be trimmed to fit the one page instead of flowing onto a second. Cards already posted
+are not rebuilt unless asked. VTE cards keep their burgundy accent `#7F1D2D` so they stay
+recognisable beside the oncology cards. First cards rebuilt in this style: vte-cards/
+2026-12-20-vte-prophylaxis-ambulatory-khorana-mobile/ and oncology-cards/
+2026-12-21-tls-risk-stratification-rasburicase-mobile/.
 
-The look is still the "One Disease a Day" mobile book (the PDF Dr Ehab sent 21 Dec, saved at
+The look follows the "One Disease a Day" mobile book (the PDF Dr Ehab sent 21 Dec, saved at
 inbox/2026-12-21/OneDiseaseADay-01-cardiology-2.pdf, pages 3-6): white page, small accent
 uppercase kicker, large bold navy title with airy two-line leading, a big headline number in
-its own band, stacked light panels with a numbered heading, bold lead-in words and a source
-line, and a footer with the citation and disclaimer.
+its own band, a light panel with a numbered heading, bold lead-in words and a source line,
+and a footer with the citation and disclaimer.
 
 ## Page
 
-- **Width 124.0 mm, height 330.6 mm portrait = 351.5 x 937.1 pt.** Every page identical size.
-  At 300 dpi that is 1465 x 3905 px (124.0 mm x 300 / 25.4 = 1464.6 px; note that the 1646 px
-  figure in the 22 Dec note is 139.4 mm at 300 dpi and does not fit a 124.0 mm page — the page
-  size in mm/pt is the master, the PNG follows it).
-- **Margins:** 8 mm left and right (22.68 pt), giving a 108 mm text column (306.1 pt). Text
-  inside a panel has 98 mm usable (277.8 pt): 5 mm (14.17 pt) panel padding each side. Top and
-  bottom breathing room 8 mm (22.68 pt), plus a footer band on every page.
+- **Width 121.9 mm, height 216.7 mm portrait = 345.6 x 614.4 pt = 1440 x 2560 px at 300 dpi.**
+  One page per card. The PNG is exactly 1440 x 2560 px (the rasteriser can come back one
+  pixel over; the build trims it to the exact size).
+- **Margins:** 8 mm left and right (22.68 pt), giving a 105.9 mm text column (300.2 pt). Text
+  inside a panel has 95.9 mm usable (272 pt): 5 mm (14.17 pt) panel padding each side. Top and
+  bottom breathing room 8 mm (22.68 pt), plus a 17.8 pt footer band at the foot.
 - **Background:** `#FFFFFF`. Nothing inside the margins except the footer rule across the
   text column.
-- **One image per queue entry.** `posts.json` takes a single `image` or `image_url`; a card
-  that fits one page is one PNG. A card that runs past one page uses "Page N of M" (see Footer)
-  and its posting image is the stacked `card-all.png` (or the pages are not split across posts).
+- **One image per queue entry.** `posts.json` takes a single `image` or `image_url`; the card
+  is one PNG, `card.png` (1440 x 2560 px). There is no second page and no `card-all.png`.
 
 ## Type
 
@@ -39,17 +40,17 @@ Two weights only — Liberation Sans Regular and Bold; no italics, no condensed 
 |---|---|---|---|---|
 | Kicker (uppercase, tracked +0.9 pt) | 11.0 pt | Bold | burgundy accent | 1.3 |
 | Page title | 22 pt (range 20-24) | Bold | `#0D2B45` | 2.0x (44 pt) |
-| Deck | 11.5 pt | Regular | `#1A1A1A` | 1.45 |
+| Deck (optional, drop it first when space is short) | 11.5 pt | Regular | `#1A1A1A` | 1.45 |
 | Headline stat number | 30 pt (range 27-33); hero up to 55 pt | Bold | burgundy accent | 1.02 |
 | Stat unit | 15 pt (hero) / 11 pt | Bold | burgundy accent | same baseline |
 | Stat claim line | 11.5 pt | Regular | `#0D2B45` | 1.45 |
 | Panel heading | 14.5 pt | Bold | `#0D2B45` | 1.32 |
 | Panel number | 11.5 pt | Bold | burgundy accent | with heading |
-| Body | 11.0 pt minimum (never under 10 pt for anything readable) | Regular | `#1A1A1A` | 1.45 |
+| Body | 11.0 pt minimum (never under 11.0 pt) | Regular | `#1A1A1A` | 1.45 |
 | Bold lead-in inside body | 11.0 pt | Bold | `#1A1A1A` | 1.45 |
 | Source credits / panel source line | 10.5 pt | Regular | `#5A6470` | 1.30 |
 | Footer citation and disclaimer | 10.5 pt | Regular | `#5A6470` | 1.30 |
-| Footer page number ("Page N of M") | 10.0 pt | Regular | `#5A6470` | 1.30 |
+| Footer page number ("Page 1 of 1") | 10.0 pt | Regular | `#5A6470` | 1.30 |
 
 - Line spacing 1.45 everywhere in running text; title leading ~2x (44 pt on 22 pt).
 - Live type only, real font files, never text baked into a generated image.
@@ -72,21 +73,34 @@ Two weights only — Liberation Sans Regular and Bold; no italics, no condensed 
 
 ## Structure
 
-- Single column, no side-by-side boxes. Panels stack with a clear gap (9 pt).
-- **Big stat block in its own band above the caption/body**, never beside or behind text.
-  Use it only when one number decides the card; number 55 pt for the one hero stat, 30 pt for
-  a normal stat.
+- Single column, no side-by-side boxes.
+- **Big stat block in its own band above the panel**, never beside or behind text. Use it only
+  when one number decides the card; number 55 pt for the one hero stat, 30 pt for a normal stat.
 - **Multi-line titles with ~2x line-height leading** (2 lines at 22 pt = 88 pt).
 - **Flow content runs downward with arrows**: any sequence (pathway, stepwise decision) is laid
   vertically with a small downward accent arrow between steps. Never left-to-right.
 - **Tables: maximum two columns**; anything wider is rewritten as labelled rows. Intervals are
   written as text ("RR 0.51 (0.34-0.67)").
-- Top to bottom: kicker, title, deck, optional stat band, 2-4 numbered panels (heading row,
-  items with bold lead-ins, source line), footer.
-- **Footer on every page** with "Page N of M" continuous (single card: "Page 1 of 1" plus the
-  citation/disclaimer). The citation and disclaimer sit above the footer rule on the final
-  page; every earlier page carries the rule and its page number.
+- Top to bottom on the one page: kicker, title, optional deck, optional stat band, **one
+  numbered panel** (heading row, rows with bold lead-ins, source line), footer. A second panel
+  goes in only when both fit comfortably; otherwise trim rows from the first.
+- **Footer on the one page**: the full citation and the disclaimer/caveats at 10.5 pt above the
+  footer rule, "Page 1 of 1" at 10.0 pt bottom right.
 - Every panel carries its own source line; the footer carries the full citation.
+
+## Fitting the single page
+
+- **The page is fixed: 345.6 x 614.4 pt (1440 x 2560 px).** There is no second page. When the
+  content overflows, the build stops with the overflow in points and writes nothing.
+- **Trim rows, never the type.** The fixes, in order: drop the deck; drop the least-deciding
+  panel; shorten a panel's rows to the facts that decide the choice; shorten a row's wording
+  (keep the grade, the dose, the interval and the words "consider" / "offer"); shorten the
+  panel source line to one line; shorten the footer note's caveats to the ones that change how
+  the claim is read.
+- Never shrink body below 11.0 pt, source lines below 10.5 pt, or the footer below 10.5 / 10.0 pt.
+  Never move text into the margin.
+- Target sample: `vte-cards/2026-12-20-vte-prophylaxis-ambulatory-khorana-mobile/` (hero stat +
+  one Khorana-score panel + footer).
 
 ## Content rules
 
@@ -103,20 +117,18 @@ Two weights only — Liberation Sans Regular and Bold; no italics, no condensed 
 - No tables wider than two columns; write intervals as text.
 - Colour is never the only encoding: pair it with a label, shape or position. Check contrast at
   phone size before committing.
-- If the content needs more than one page, let it flow and print "Page N of M" — or cut rows
-  that do not decide the choice. Never shrink body text below 11.0 pt or the footer below
-  10.5/10.0 pt.
+- If the content cannot fit one page without losing the claim or its strength, cut a row or
+  split the topic into two cards on two days. Never shrink body text below 11.0 pt or the
+  footer below 10.5/10.0 pt.
 
 ## Drawings and output files
 
 - Drawings are generated **SVG**: shapes, rules and text only, no downloaded raster images.
-- **SVG per page** (`card.svg` for a single page, `card-p1.svg`, `card-p2.svg`, ... when the
-  content flows to more than one page) converted to a **vector PDF** — `cairosvg` where it is
+- **One SVG per card** (`card.svg`) converted to a **vector PDF** — `cairosvg` where it is
   installed, WeasyPrint on the same SVG where it is not. Fonts embedded, text extractable.
-- **One PDF per card/series** (`card.pdf`), every page 351.5 x 937.1 pt.
-- **PNG preview for the posting pipeline**: 300 dpi, 1465 x 3905 px per page (`card.png` is
-  page 1; `card-p2.png`... later pages; `card-all.png` stacks the pages into one image).
-  Rendered straight from the vector PDF, lossless PNG, no resampling or JPEG step.
+- **One PDF per card** (`card.pdf`), exactly 345.6 x 614.4 pt.
+- **PNG for the posting pipeline**: 300 dpi, exactly 1440 x 2560 px, `card.png`, rendered
+  straight from the vector PDF, lossless, no resampling or JPEG step.
 - Build with a script you keep: `build.py` + `cardkit.py` in the card folder, one function per
   panel type, citation and disclaimer as constants at the top.
 
