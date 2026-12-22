@@ -63,7 +63,7 @@ media-field checks.
 
 - Exactly one of `image` (`cards/<id>.png`, a file in this repository) or
   `image_url` (a verified direct-download link).
-- Card spec: book page 124.0 x 330.6 mm (351.5 x 937.1 pt), SVG -> vector PDF, 300 dpi PNG 1465 x 3905 px, built to `card-style.md` (version 3) / `template.md`.
+- Card spec: single page 121.9 x 216.7 mm (1440 x 2560 px at 300 dpi = 345.6 x 614.4 pt), one page per card, SVG -> vector PDF, 300 dpi PNG exactly 1440 x 2560 px, built to `card-style.md` (version 4) / `template.md`.
 - Add a card only when fewer than 4 unposted cards are waiting.
 - Commit message: `Add card <id> (muse)`.
 
@@ -121,7 +121,7 @@ characters. The links page at https://oncodocacademy.github.io/ lists all nine c
 ## Files
 
 - `video-posts.json` — video queue; `posts.json` — card queue.
-- `card-style.md` — VTE card house style, version 3 (book page, 124.0 x 330.6 mm); `template.md` — fill-in template.
+- `card-style.md` — VTE card house style, version 4 (single page 1440 x 2560 px, 121.9 x 216.7 mm); `template.md` — fill-in template.
 - `reference/README.md` — note on the (absent) original style reference.
 - `.github/scripts/validate_queues.py` — queue shape and append-only checks.
 - `cards/` and `videos/` — repository-local media, if a binary route is ever
