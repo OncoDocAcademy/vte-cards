@@ -127,6 +127,13 @@
    "slot": "2026-12-23T07:15:00+03:00",
    "posted_at": "2026-12-23T04:58:34Z",
    "message_id": 30
+  },
+  {
+   "id": "2026-12-23-interrupting-anticoagulant-therapy-consider-prophylaxis",
+   "caption": "Anticoagulant interrupted: consider VTE prophylaxis if risk is increased.\n- Consider VTE prophylaxis for people at increased risk of VTE who are interrupting anticoagulant therapy (1.3.17).\n- Contrast: people receiving anticoagulant drugs as part of treatment for an acute coronary syndrome do not usually need VTE prophylaxis (1.4.1).\n- Recommendation 1.3.17 names no drug, dose, or duration.\nSource: National Institute for Health and Care Excellence (NICE). Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism. NICE guideline NG89, 2018. https://www.nice.org.uk/guidance/ng89/chapter/recommendations\nWhen anticoagulation is interrupted in your unit, who decides?\n\nAll links: https://oncodocacademy.github.io/",
+   "video_url": "https://drive.google.com/uc?id=1OlNTO9jRPys-YnQpkLGgSnkczotcIypw&export=download",
+   "posted": false,
+   "slot": "2026-12-23T13:15:00+03:00"
   }
  ]
 }
