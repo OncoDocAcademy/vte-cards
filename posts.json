@@ -136,9 +136,11 @@
    "id": "2026-12-22-primary-vte-prevention-open-questions",
    "caption": "Primary VTE prevention: what remains unresolved.\n- Pharmacological thromboprophylaxis consistently reduces VTE in most settings, but its use continues to vary widely.\n- Uncertainty persists about the VTE risk threshold that justifies prophylaxis and the relative weight of symptomatic versus screening-detected VTE; available risk assessment models have limited performance and clinical impact.\n- Heterogeneous guideline recommendations, competing risks and time-to-benefit in frail or palliative-care patients, and uncertainty about the optimal agent, dose and duration limit implementation.\nSource: Di Nisio M, Connors JM, Le Gal G, van Es N. Remaining issues in primary prevention of venous thromboembolism. J Thromb Haemost 2026 Dec 21 (narrative review, abstract only); doi:10.1016/j.jtha.2026.11.029; PMID 43223456. Verified 22 December 2026.\nWhich VTE risk threshold do you use? Do you count screening-detected VTE?\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?id=1WvsaVqG8Aj6v1thGBa-d6aL1xgptUujg&export=download",
-   "posted": false,
+   "posted": true,
    "source": "journal",
-   "slot": "2026-12-23T10:15:00+03:00"
+   "slot": "2026-12-23T10:15:00+03:00",
+   "posted_at": "2026-12-23T07:56:58Z",
+   "message_id": 31
   },
   {
    "id": "2026-12-22-vte-prophylaxis-ambulatory-khorana-mobile",
