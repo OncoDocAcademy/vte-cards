@@ -126,9 +126,11 @@
    "id": "2026-12-22-arthroscopic-knee-surgery-90-minute-rule",
    "caption": "Arthroscopic knee surgery: prophylaxis generally not needed under 90 minutes at low VTE risk.\n- Be aware VTE prophylaxis is generally not needed where total anaesthesia time is less than 90 minutes and the person is at low risk of VTE.\n- Consider LMWH 6 to 12 hours after surgery for 14 days if total anaesthesia time is more than 90 minutes or VTE risk outweighs bleeding risk.\nSource: National Institute for Health and Care Excellence (NICE). Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism. NICE guideline NG89, 2018. https://www.nice.org.uk/guidance/ng89/chapter/recommendations\nDo you record total anaesthesia time in the VTE assessment for arthroscopy lists?\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?id=1iQlnp7ZCvy-STTeh-Oif92DEbWvZigsv&export=download",
-   "posted": false,
+   "posted": true,
    "source": "muse",
-   "slot": "2026-12-23T04:15:00+03:00"
+   "slot": "2026-12-23T04:15:00+03:00",
+   "posted_at": "2026-12-23T01:16:17Z",
+   "message_id": 29
   },
   {
    "id": "2026-12-22-primary-vte-prevention-open-questions",
