@@ -190,6 +190,14 @@
    "posted": false,
    "slot": "2026-12-25T01:15:00+03:00",
    "source": "muse"
+  },
+  {
+   "id": "2026-12-24-caprini-risk-tiers-general-abdominal-pelvic-surgery",
+   "caption": "Caprini tiers in general/abdominal-pelvic surgery: match prophylaxis to tier (CHEST/ACCP 2012).\n- Very low (Caprini 0, VTE risk <0.5%): recommend no pharmacologic (Grade 1B) or mechanical (Grade 2C) prophylaxis other than early ambulation. Low (1-2, ~1.5%): suggest mechanical prophylaxis, preferably IPC, over none (Grade 2C).\n- Moderate (3-4, ~3.0%), not high bleeding risk: suggest LMWH (2B), low-dose UFH (2B), or IPC (2C). High (5 or more, ~6.0%), not high bleeding risk: recommend LMWH or low-dose UFH (1B); suggest adding elastic stockings or IPC (2C).\n- High bleeding risk at moderate/high VTE risk: suggest IPC until bleeding risk diminishes.\nSource: Gould MK et al. Prevention of VTE in nonorthopedic surgical patients: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: American College of Chest Physicians Evidence-Based Clinical Practice Guidelines. Chest. 2012. DOI: 10.1378/chest.11-2297\nDoes your unit record a Caprini score before surgery?\n\nAll links: https://oncodocacademy.github.io/",
+   "video_url": "https://drive.google.com/uc?id=1x8pzSWXc27o9n5vuv6qzFULfEuB88yRt&export=download",
+   "posted": false,
+   "slot": "2026-12-25T07:15:00+03:00",
+   "source": "muse"
   }
  ]
 }
