@@ -15,21 +15,31 @@ if isinstance(data, dict):
     posts = data.get('posts', [])
 else:
     posts = data; data = {'channel': CHAT, 'posts': posts}
-# Queue order is file order: first entry not posted.
-# Optional "slot" is an ISO 8601 date-time with offset, e.g. 2026-12-21T19:15:00+03:00.
-# A missing or unparseable slot is due now (backward compatible). A future slot is
-# not due yet: exit 0 without sending, so the frequent cron runs are safe no-ops.
-entry = next((p for p in posts if not p.get('posted')), None)
-if not entry:
+# Pick the earliest DUE unposted entry (owner-approved 2026-12-24), so an
+# entry appended for an earlier empty slot is not blocked behind later-slotted
+# entries. Optional "slot" is ISO 8601 with offset. Missing/unparseable/naive
+# slot is due now (backward compatible), sorted first. Future slots are not
+# due: if none is due, exit 0 so frequent cron runs are safe no-ops.
+def _slot(p):
+    raw = p.get('slot')
+    if raw:
+        try:
+            dt = datetime.fromisoformat(str(raw).strip().replace('Z', '+00:00'))
+        except ValueError:
+            return None
+        if dt.tzinfo is not None:
+            return dt
+    return None
+_now = datetime.now(timezone.utc)
+_pending = [(i, p) for i, p in enumerate(posts) if not p.get('posted')]
+if not _pending:
     print('no pending video'); sys.exit(0)
-raw_slot = entry.get('slot')
-if raw_slot:
-    try:
-        slot = datetime.fromisoformat(str(raw_slot).strip().replace('Z', '+00:00'))
-    except ValueError:
-        slot = None
-    if slot is not None and slot.tzinfo is not None and slot > datetime.now(timezone.utc):
-        print('next video not due yet:', entry.get('id'), 'slot', raw_slot); sys.exit(0)
+_due = [( _slot(p) or datetime.min.replace(tzinfo=timezone.utc), i, p)
+        for i, p in _pending if _slot(p) is None or _slot(p) <= _now]
+if not _due:
+    _next = min(_pending, key=lambda t: _slot(t[1]))
+    print('next video not due yet:', _next[1].get('id'), 'slot', _next[1].get('slot')); sys.exit(0)
+entry = min(_due, key=lambda t: (t[0], t[1]))[2]
 print('picked', entry.get('id'))
 if not BOT:
     print('TELEGRAM_BOT_TOKEN secret is missing'); sys.exit(1)
