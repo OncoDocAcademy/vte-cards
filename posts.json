@@ -235,9 +235,11 @@
    "id": "2026-12-24-ivc-filter-surveillance-ultrasound-not-primary-prevention",
    "caption": "IVC filters and surveillance ultrasound: not for primary VTE prevention in surgery.\n- General and abdominal-pelvic surgery: CHEST/ACCP suggests an inferior vena cava (IVC) filter should not be used for primary VTE prevention (Recommendation 3.6.9, Grade 2C).\n- Periodic surveillance with venous compression ultrasound should not be performed (Recommendation 3.6.10, Grade 2C).\n- Scope: primary prevention in general and abdominal-pelvic surgical patients, across risk groups; this does not replace risk-tier prophylaxis.\nSource: Gould MK et al. Prevention of VTE in nonorthopedic surgical patients: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: American College of Chest Physicians Evidence-Based Clinical Practice Guidelines. Chest. 2012. DOI: 10.1378/chest.11-2297\nAre IVC filters or surveillance scans ever requested for primary prevention in your unit?\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?id=1QKxCqjd5bMjthkFXo-_ugdCsiOSUr-8t&export=download",
-   "posted": false,
+   "posted": true,
    "slot": "2026-12-25T22:15:00+03:00",
-   "source": "muse"
+   "source": "muse",
+   "posted_at": "2026-12-25T19:29:45Z",
+   "message_id": 52
   },
   {
    "id": "2026-12-25-turp-no-routine-drug-prophylaxis-lmwh-ufh-if-used",
