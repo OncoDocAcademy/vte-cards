@@ -225,8 +225,10 @@
    "id": "2026-12-25-pancreatic-cancer-chemotherapy-consider-lmwh-prophylaxis",
    "caption": "Pancreatic cancer on chemotherapy: consider LMWH VTE prophylaxis (NICE NG89).\n- Default 1.6.1: do not offer VTE prophylaxis to mobile people on cancer-modifying treatment (radiotherapy, chemotherapy, immunotherapy), except 1.6.2/1.6.3 or increased VTE risk from another cause.\n- Exception 1.6.3: consider pharmacological VTE prophylaxis with LMWH for people with pancreatic cancer receiving chemotherapy. Consider, not automatic: weigh VTE vs bleeding risk and document.\n- Duration 1.6.4: if giving prophylaxis under 1.6.2/1.6.3, continue for as long as they are receiving chemotherapy.\nSource: NICE guideline NG89, Venous thromboembolism in over 16s (2018; minor changes Sep 2025), verified current 2026-12-25. https://www.nice.org.uk/guidance/ng89/chapter/recommendations\nDoes your chemotherapy checklist prompt the pancreatic cancer question?",
    "video_url": "https://drive.google.com/uc?id=16oOwNbdP63IYRqEuvSILPH8DXqOSsAQW&export=download",
-   "posted": false,
-   "slot": "2026-12-26T01:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-26T01:15:00+03:00",
+   "posted_at": "2026-12-25T22:36:18Z",
+   "message_id": 53
   },
   {
    "id": "2026-12-25-pregnancy-immobilised-3-days-combined-prophylaxis",
