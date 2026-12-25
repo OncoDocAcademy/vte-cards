@@ -256,6 +256,30 @@
    "slot": "2026-12-25T10:15:00+03:00",
    "posted_at": "2026-12-25T07:51:22Z",
    "message_id": 48
+  },
+  {
+   "id": "2026-12-25-ash-isth-2026-paediatric-no-prophylaxis",
+   "caption": "Paediatric VTE: where ASH/ISTH 2026 suggests no anticoagulant prophylaxis.\n- Solid tumours incl. Hodgkin lymphoma (Rec 3), trauma (Rec 9), critically ill (Rec 11), noncardiac surgery (Rec 12): suggests no anticoagulant prophylaxis (conditional, very low certainty).\n- Hospitalised children (Rec 10): suggests none (low certainty). CVAD ≤7 days (Rec 5), or ≥8 days without cancer or TPN (Rec 6): suggests none (very low certainty).\n- Antiphospholipid antibodies without thrombosis (Rec 8): suggests no primary prophylaxis (very low certainty). All 12 recommendations are conditional.\nSource: Betensky M, et al. ASH/ISTH 2026 guidelines for anticoagulant prophylaxis in pediatric patients at risk of venous thromboembolism. Blood Adv. 2026;10(12):4303-4333. doi:10.1182/bloodadvances.2025019415. Verified 25 Dec 2026.\nDoes your paediatric unit give routine prophylaxis in any of these groups?\n\nAll links: https://oncodocacademy.github.io/",
+   "image_url": "https://drive.google.com/uc?id=1AcpodC2ku-jImB7duqj96p3VHlBRaCwl&export=download",
+   "posted": false,
+   "source": "guidelines",
+   "slot": "2026-12-26T10:15:00+03:00"
+  },
+  {
+   "id": "2026-12-25-ash-isth-2026-paediatric-prophylaxis-suggested",
+   "caption": "Paediatric VTE: where ASH/ISTH 2026 suggests anticoagulant prophylaxis.\n- Intestinal failure on home TPN beyond 60 days (Rec 4): suggests anticoagulant prophylaxis rather than none (conditional, very low certainty); excludes neonates and short-term TPN.\n- Antiphospholipid syndrome (Rec 7): suggests secondary anticoagulant prophylaxis (conditional, low certainty).\n- ALL or lymphoblastic lymphoma (Rec 1): suggests either prophylaxis or none, by individual thrombosis and bleeding risk and patient values (conditional, low certainty). Subgroups that may benefit: age ≥10 years, obesity, T-cell immunophenotype, high-risk ALL, personal or family history of thrombosis.\nSource: Betensky M, et al. ASH/ISTH 2026 guidelines for anticoagulant prophylaxis in pediatric patients at risk of venous thromboembolism. Blood Adv. 2026;10(12):4303-4333. doi:10.1182/bloodadvances.2025019415. Verified 25 Dec 2026.\nHow does your centre decide in paediatric ALL?\n\nAll links: https://oncodocacademy.github.io/",
+   "image_url": "https://drive.google.com/uc?id=1tkkNGJAXsvCKjzt7aEfc14VNDY_nv5fA&export=download",
+   "posted": false,
+   "source": "guidelines",
+   "slot": "2026-12-26T16:15:00+03:00"
+  },
+  {
+   "id": "2026-12-25-nice-ng89-intracranial-haemorrhage-hold-prophylaxis",
+   "caption": "Intracranial haemorrhage: hold drug prophylaxis until the lesion is secured or stable.\n- Do not offer pharmacological VTE prophylaxis to people with ruptured cranial vascular malformations or intracranial haemorrhage (spontaneous or traumatic) until the lesion is secured or the condition stabilised (1.12.10).\n- Cranial surgery: consider mechanical prophylaxis from admission, stockings or intermittent pneumatic compression, for 30 days or until mobile or discharged (1.12.5, 1.12.6).\n- Cranial surgery with VTE risk outweighing bleeding risk: consider adding LMWH 24 to 48 hours after surgery for at least 7 days (1.12.8).\nSource: NICE. Venous thromboembolism in over 16s. NICE guideline NG89. Published 21 March 2018; last updated 13 August 2019; reviewed 18 September 2024 and not updated. https://www.nice.org.uk/guidance/ng89/chapter/Recommendations\nWhen do you restart drug prophylaxis after an intracranial haemorrhage?\n\nAll links: https://oncodocacademy.github.io/",
+   "image_url": "https://drive.google.com/uc?id=1t7gbyDqSFfUfLXXRbBqWfJbCm5oVpnku&export=download",
+   "posted": false,
+   "source": "guidelines",
+   "slot": "2026-12-26T22:15:00+03:00"
   }
  ]
 }
