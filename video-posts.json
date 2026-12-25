@@ -216,8 +216,10 @@
    "id": "2026-12-25-major-abdominal-cancer-surgery-extend-prophylaxis-28-days",
    "caption": "Major abdominal cancer surgery: consider extending VTE drug prophylaxis to 28 days.\n- NICE NG89 1.14.3: add pharmacological prophylaxis for a minimum of 7 days after abdominal surgery if VTE risk outweighs bleeding risk (LMWH or fondaparinux sodium).\n- 1.14.4: consider extending pharmacological prophylaxis to 28 days postoperatively after major cancer surgery in the abdomen. Consider, not automatic: recheck bleeding risk and individual factors, and document the decision.\n- Discharge: teach correct use and duration, confirm the patient can use it or has help, and notify the GP (1.2.5, 1.2.7, 1.2.8).\nSource: NICE guideline NG89, Venous thromboembolism in over 16s (2018; minor changes Sep 2025), verified current 2026-12-25. https://www.nice.org.uk/guidance/ng89/chapter/recommendations\nDoes your discharge checklist prompt the 28-day question?\n\nAll links: https://oncodocacademy.github.io/",
    "video_url": "https://drive.google.com/uc?id=1Ll6jqn6lFSE_Loj9MBOAd147FHlcdftR&export=download",
-   "posted": false,
-   "slot": "2026-12-25T19:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-25T19:15:00+03:00",
+   "posted_at": "2026-12-25T16:32:16Z",
+   "message_id": 51
   },
   {
    "id": "2026-12-25-pancreatic-cancer-chemotherapy-consider-lmwh-prophylaxis",
