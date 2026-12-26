@@ -265,9 +265,11 @@
    "id": "2026-12-25-ash-isth-2026-paediatric-no-prophylaxis",
    "caption": "Paediatric VTE: where ASH/ISTH 2026 suggests no anticoagulant prophylaxis.\n- Solid tumours incl. Hodgkin lymphoma (Rec 3), trauma (Rec 9), critically ill (Rec 11), noncardiac surgery (Rec 12): suggests no anticoagulant prophylaxis (conditional, very low certainty).\n- Hospitalised children (Rec 10): suggests none (low certainty). CVAD ≤7 days (Rec 5), or ≥8 days without cancer or TPN (Rec 6): suggests none (very low certainty).\n- Antiphospholipid antibodies without thrombosis (Rec 8): suggests no primary prophylaxis (very low certainty). All 12 recommendations are conditional.\nSource: Betensky M, et al. ASH/ISTH 2026 guidelines for anticoagulant prophylaxis in pediatric patients at risk of venous thromboembolism. Blood Adv. 2026;10(12):4303-4333. doi:10.1182/bloodadvances.2025019415. Verified 25 Dec 2026.\nDoes your paediatric unit give routine prophylaxis in any of these groups?\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?id=1AcpodC2ku-jImB7duqj96p3VHlBRaCwl&export=download",
-   "posted": false,
+   "posted": true,
    "source": "guidelines",
-   "slot": "2026-12-26T10:15:00+03:00"
+   "slot": "2026-12-26T10:15:00+03:00",
+   "posted_at": "2026-12-26T07:30:34Z",
+   "message_id": 56
   },
   {
    "id": "2026-12-25-ash-isth-2026-paediatric-prophylaxis-suggested",
