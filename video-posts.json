@@ -234,8 +234,10 @@
    "id": "2026-12-25-pregnancy-immobilised-3-days-combined-prophylaxis",
    "caption": "Pregnancy and immobility: consider combined VTE prophylaxis (NICE NG89 1.16.6).\n- Who: pregnant women, or women who gave birth, had a miscarriage or termination in the past 6 weeks, likely to be immobilised or have significantly reduced mobility for 3 or more days after surgery, including caesarean section.\n- What: consider combined prophylaxis with LMWH plus mechanical prophylaxis. Use intermittent pneumatic compression first-line; if contraindicated, use anti-embolism stockings.\n- How long: continue until she no longer has significantly reduced mobility relative to normal or anticipated mobility, or until discharge from hospital.\nSource: NICE guideline NG89, Venous thromboembolism in over 16s (published 2018; last reviewed 18 Sep 2024, minor changes Sep 2025), verified current 2026-12-25. https://www.nice.org.uk/guidance/ng89/chapter/recommendations\nDoes your postnatal checklist ask about expected mobility for the next 3 days?",
    "video_url": "https://drive.google.com/uc?id=1YkAAadjy0sI959GRfBYua13UV32LWxGw&export=download",
-   "posted": false,
-   "slot": "2026-12-26T07:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-26T07:15:00+03:00",
+   "posted_at": "2026-12-26T04:36:30Z",
+   "message_id": 55
   },
   {
    "id": "2026-12-26-palliative-care-last-days-no-vte-prophylaxis",
