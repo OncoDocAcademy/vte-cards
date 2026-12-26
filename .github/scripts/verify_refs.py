@@ -1,7 +1,7 @@
 import json, re, sys, time, urllib.parse, urllib.request
 
 PMID_RE = re.compile(r'PMID[:\s#]*((?:\d[\s\-]*){5,9}\d)', re.I)
-DOI_RE = re.compile(r'10\.\d{4,9}/[^\s,\]\"<>]+', re.I)
+DOI_RE = re.compile(r'10\.\d{4,9}/[^\s,\]\"<>~]+', re.I)
 
 
 def _get(url, timeout=30):
