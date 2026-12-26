@@ -275,9 +275,11 @@
    "id": "2026-12-25-ash-isth-2026-paediatric-prophylaxis-suggested",
    "caption": "Paediatric VTE: where ASH/ISTH 2026 suggests anticoagulant prophylaxis.\n- Intestinal failure on home TPN beyond 60 days (Rec 4): suggests anticoagulant prophylaxis rather than none (conditional, very low certainty); excludes neonates and short-term TPN.\n- Antiphospholipid syndrome (Rec 7): suggests secondary anticoagulant prophylaxis (conditional, low certainty).\n- ALL or lymphoblastic lymphoma (Rec 1): suggests either prophylaxis or none, by individual thrombosis and bleeding risk and patient values (conditional, low certainty). Subgroups that may benefit: age ≥10 years, obesity, T-cell immunophenotype, high-risk ALL, personal or family history of thrombosis.\nSource: Betensky M, et al. ASH/ISTH 2026 guidelines for anticoagulant prophylaxis in pediatric patients at risk of venous thromboembolism. Blood Adv. 2026;10(12):4303-4333. doi:10.1182/bloodadvances.2025019415. Verified 25 Dec 2026.\nHow does your centre decide in paediatric ALL?\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?id=1tkkNGJAXsvCKjzt7aEfc14VNDY_nv5fA&export=download",
-   "posted": false,
+   "posted": true,
    "source": "guidelines",
-   "slot": "2026-12-26T16:15:00+03:00"
+   "slot": "2026-12-26T16:15:00+03:00",
+   "posted_at": "2026-12-26T13:50:49Z",
+   "message_id": 58
   },
   {
    "id": "2026-12-25-nice-ng89-intracranial-haemorrhage-hold-prophylaxis",
