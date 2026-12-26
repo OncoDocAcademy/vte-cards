@@ -252,8 +252,10 @@
    "id": "2026-12-26-esaic-icu-anti-xa-no-routine-monitoring",
    "caption": "ICU LMWH prophylaxis: no routine anti-Xa monitoring (ESAIC 2024, intensive care Q7).\n- Suggest no routine monitoring of anti-factor Xa (aFXa) levels in ICU patients receiving LMWH thromboprophylaxis (Grade 2C). The prophylactic target range is not well defined; suggested peak 0.2-0.4 IU/ml and trough 0.1-0.2 IU/ml lack hard outcome correlation.\n- Suggest aFXa monitoring in selected cases: renal impairment or morbid obesity (Grade 2C).\n- For those patients, suggest using an aFXa-level dose adjustment protocol (Grade 2C).\nSource: European guidelines on peri-operative venous thromboembolism prophylaxis, first update (ESAIC), intensive care chapter, Eur J Anaesthesiol 2024;41(8). doi:10.1097/EJA.0000000000002011. Verified current 2026-12-26. https://doi.org/10.1097/EJA.0000000000002011\nDoes your ICU check anti-Xa routinely, or only in renal impairment and morbid obesity?",
    "video_url": "https://drive.google.com/uc?id=1ZwBxXD5jW2opWfPASlEByh4WmKY9XYy8&export=download",
-   "posted": false,
-   "slot": "2026-12-26T19:15:00+03:00"
+   "posted": true,
+   "slot": "2026-12-26T19:15:00+03:00",
+   "posted_at": "2026-12-26T17:57:11Z",
+   "message_id": 59
   },
   {
    "id": "2026-12-26-esaic-day-fast-track-surgery-prophylaxis",
