@@ -88,21 +88,28 @@ back byte-identical.
   over-long caption. Nothing truncates a caption.
 - Two or three takeaways, then the full source, then one to three questions
   for the viewer.
-- No hashtags. The only links in the caption are the source and the links
-  footer below.
-- Every caption ends with the links footer below, appended verbatim as the last
-  line after a blank line: one short line pointing to the OncoDoc Academy links
-  page, which lists all nine channels (Telegram, WhatsApp, Instagram, Facebook).
-  Copy it character for character; do not reword or drop the link.
+- No hashtags.
+- **Video captions** (owner ruling 2026-12-26): source link + pinned-post
+  line only, ending with the line below. No "All links:" footer in video
+  captions.
+- **Card captions** unchanged: end with the links footer below, appended
+  verbatim as the last line after a blank line. Copy it character for
+  character; do not reword or drop the link. The footer is 44 characters
+  (46 with the blank line before it), so the rest of a card caption has
+  about 978 characters.
 
+Video caption ending:
+```
+All our channels are in the pinned post 📌
+```
+
+Card caption ending:
 ```
 All links: https://oncodocacademy.github.io/
 ```
 
-Every caption ends with the links footer (the line above); keep the whole caption within
-the platform limit — if it exceeds 1024 characters, shorten the prose, never drop the footer. The
-footer is 44 characters (46 with the blank line before it), so the rest of the caption has about 978
-characters. The links page at https://oncodocacademy.github.io/ lists all nine channels.
+Keep the whole caption within the platform limit — if it exceeds 1024
+characters, shorten the prose, never drop the ending line.
 
 ## Sources and accuracy
 
