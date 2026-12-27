@@ -325,9 +325,11 @@
    "id": "2026-12-26-esaic-2024-urology-prophylaxis",
    "caption": "Urology: three tiers of VTE prophylaxis (ESAIC 2024, Chapter 12).\n- Ambulatory day surgery (e.g. circumcision, vasectomy, hydrocele repair, ureteroscopy): recommend against pharmacological (Grade 1B) and mechanical (Grade 1B) prophylaxis.\n- Open radical cystectomy, or open radical prostatectomy with extended lymphadenectomy: pharmacological prophylaxis (Grade 1A or 1B by risk stratum) and mechanical suggested (Grade 2C).\n- Other procedures: tailor to procedure, approach, lymphadenectomy extent, prior VTE, age and BMI.\n- Start postoperative day 1; extend to 2 to 4 weeks when drug prophylaxis is used; LMWH can be used, DOACs may be used.\nSource: Tikkinen KAO, et al. ESAIC 2024 first update. Chapter 12: Urology. Eur J Anaesthesiol. 2024;41(8):618-621. doi:10.1097/EJA.0000000000002012. PMID: 38957030. Verified 26 Dec 2026.\nWhen do you start prophylaxis after radical prostatectomy?\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?id=1OPnpiu7mlRNnYznkPVI88Q4iHkRquLaM&export=download",
-   "posted": false,
+   "posted": true,
    "source": "guidelines",
-   "slot": "2026-12-27T22:15:00+03:00"
+   "slot": "2026-12-27T22:15:00+03:00",
+   "posted_at": "2026-12-27T19:15:05Z",
+   "message_id": 69
   },
   {
    "id": "2026-12-27-esaic-2024-mechanical-prophylaxis",
