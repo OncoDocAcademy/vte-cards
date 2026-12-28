@@ -345,9 +345,11 @@
    "id": "2026-12-27-esaic-2024-thoracic-oncology-surgery",
    "caption": "Thoracic cancer surgery: LMWH, combined, extended (ESAIC 2024, Chapter 2).\n- Lobectomy, segmentectomy, pneumonectomy, extended resection, oesophagectomy: suggest LMWH or UFH over none, LMWH over UFH, non-DOAC over DOAC; DOACs only in trials.\n- Add mechanical to drugs; IPC or GCS if no drugs.\n- Extend 28–35 days after pneumonectomy, extended resection or oesophagectomy, and after lobectomy/segmentectomy at moderate or high thrombosis risk; low risk: in-hospital only.\n- Screening: against routine screening after lobectomy/segmentectomy; for it after pneumonectomy, extended resection or oesophagectomy.\n- All conditional; certainty low or very low except LMWH over UFH (moderate).\nSource: Shargall Y, Brunelli A. ESAIC 2024 first update. Chapter 2: Thoracic oncology surgical patients. Eur J Anaesthesiol 2024;41(8):573-576. doi:10.1097/EJA.0000000000002008. PMID: 38957021. Current version. Verified 27 Dec 2026.\nExtend beyond discharge after which operations?\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?id=1N_n4UhXSsmcNGUwSxIJ6EH-qnfsDdCiG&export=download",
-   "posted": false,
+   "posted": true,
    "source": "guidelines",
-   "slot": "2026-12-28T10:15:00+03:00"
+   "slot": "2026-12-28T10:15:00+03:00",
+   "posted_at": "2026-12-28T07:15:05Z",
+   "message_id": 73
   },
   {
    "id": "2026-12-27-ash-isth-2026-paediatric-cvad-no-prophylaxis",
