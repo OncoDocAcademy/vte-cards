@@ -365,9 +365,11 @@
    "id": "2026-12-27-esaic-2024-nonambulatory-orthopaedics",
    "caption": "Nonambulatory orthopaedic surgery: after THA, TKA and hip fracture, give drug prophylaxis (ESAIC 2024, Chapter 13).\n- THA, TKA and hip fracture: recommend pharmacological prophylaxis over none (Grade 1A); LMWH or DOAC (Grade 1A).\n- Fast-track THA, TKA or hip fracture: LMWH or DOAC (Grade 1B); aspirin also after fast-track THA and TKA (Grade 1C), not validated after hip fracture.\n- Low VTE risk procedure: no patient risk factor, no drugs (Grade 2B); with one, LMWH or DOAC unless bleeding risk is high (Grade 2B), then mechanical (Grade 2C).\n- High VTE risk procedure: LMWH or DOAC unless bleeding risk is high (Grade 2B), then mechanical (Grade 2C). No recommendation for or against aspirin in either tier.\nSource: Jenny JY, et al. ESAIC 2024 first update, Chapter 13. Eur J Anaesthesiol 2024;41(8):622-626. doi:10.1097/EJA.0000000000002020. PMID: 38957031. Current version. Verified 27 Dec 2026.\nIs fast-track routine on your orthopaedic ward?\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?id=1Gcir7oxBAssdAg686vwePoXQZN3E2J3d&export=download",
-   "posted": false,
+   "posted": true,
    "source": "guidelines",
-   "slot": "2026-12-28T22:15:00+03:00"
+   "slot": "2026-12-28T22:15:00+03:00",
+   "posted_at": "2026-12-28T19:15:05Z",
+   "message_id": 77
   },
   {
    "id": "2026-12-28-esaic-2024-trauma-early-lmwh",
