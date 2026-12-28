@@ -335,9 +335,11 @@
    "id": "2026-12-27-esaic-2024-mechanical-prophylaxis",
    "caption": "Mechanical VTE prophylaxis: IPC first, matched to thrombosis and bleeding risk (ESAIC 2024, Chapter 5).\n- High thrombosis risk, high bleeding risk: recommend IPC over no prophylaxis (Grade 1C).\n- High thrombosis risk, drug prophylaxis contraindicated: suggest IPC (Grade 2C).\n- Very high thrombosis risk: suggest IPC plus drug prophylaxis (Grade 1C).\n- High thrombosis risk, low bleeding risk: drugs with optional IPC or stockings (Grade 2B).\n- Low thrombosis risk (day surgery, immediate mobilisation): general measures over drugs or mechanical (Grade 1B).\n- Evidence note: mechanical prophylaxis alone is not supported; IPC appears more effective than stockings.\nSource: Fenger-Eriksen C, et al. ESAIC first update 2024. Chapter 5: Mechanical prophylaxis. Eur J Anaesthesiol. 2024;41(8):589-593. doi:10.1097/EJA.0000000000002007. PMID: 38957024. Verified 27 Dec 2026.\nWhich mechanical method does your unit use when bleeding risk is high?\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?id=1w97e4Xt9O4ptw6eZzTXnAqScOkabLtV4&export=download",
-   "posted": false,
+   "posted": true,
    "source": "guidelines",
-   "slot": "2026-12-28T04:15:00+03:00"
+   "slot": "2026-12-28T04:15:00+03:00",
+   "posted_at": "2026-12-28T01:15:04Z",
+   "message_id": 71
   },
   {
    "id": "2026-12-27-esaic-2024-thoracic-oncology-surgery",
