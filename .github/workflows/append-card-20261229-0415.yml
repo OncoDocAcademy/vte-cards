@@ -1,0 +1,61 @@
+name: append-card-20261229-0415
+on:
+  push:
+    paths:
+      - .github/workflows/append-card-20261229-0415.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Append card entry to posts.json and journal-used.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, urllib.request
+          REPO = os.environ['GITHUB_REPOSITORY']
+          TOKEN = os.environ['GITHUB_TOKEN']
+          API = 'https://api.github.com/repos/' + REPO + '/contents/'
+          H = {'Authorization': 'Bearer ' + TOKEN, 'Accept': 'application/vnd.github+json', 'User-Agent': 'pally-bot'}
+          def get(path):
+              return json.load(urllib.request.urlopen(urllib.request.Request(API + path, headers=H)))
+          def put(path, payload):
+              req = urllib.request.Request(API + path, data=json.dumps(payload).encode(), method='PUT', headers=dict(H, **{'Content-Type': 'application/json'}))
+              return json.load(urllib.request.urlopen(req))
+          entry = json.loads(base64.b64decode('ENTRYB64PLACEHOLDER').decode('utf-8'))
+          cur = get('posts.json')
+          data = json.loads(base64.b64decode(cur['content']).decode('utf-8'))
+          if not any(p.get('id') == entry['id'] for p in data['posts']):
+              data['posts'].append(entry)
+              text = json.dumps(data, ensure_ascii=False, indent=1) + '\n'
+              r = put('posts.json', {'message': 'Add VTE card ' + entry['id'], 'content': base64.b64encode(text.encode()).decode(), 'sha': cur['sha']})
+              print('posts updated', r.get('commit', {}).get('sha'))
+          else:
+              print('entry already present')
+          jentry = json.loads(base64.b64decode('JENTRYB64PLACEHOLDER').decode('utf-8'))
+          jc = get('journal-used.json')
+          jraw = base64.b64decode(jc['content']).decode('utf-8')
+          jdata = json.loads(jraw)
+          if not any(x.get('card_id') == jentry['card_id'] for x in jdata):
+              body = jraw.rstrip('\n')
+              nl = '\n' if jraw.endswith('\n') else ''
+              newjraw = body[:-1] + ',' + json.dumps(jentry, ensure_ascii=False, separators=(',', ':')) + ']' + nl
+              assert json.loads(newjraw)[-1]['card_id'] == jentry['card_id']
+              r = put('journal-used.json', {'message': 'Record DOI for ' + jentry['card_id'], 'content': base64.b64encode(newjraw.encode()).decode(), 'sha': jc['sha']})
+              print('journal updated', r.get('commit', {}).get('sha'))
+          else:
+              print('journal entry already present')
+          PY
+      - name: Remove stale one-shot append workflows
+        continue-on-error: true
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git pull --rebase || true
+          git rm -f .github/workflows/append-card-20261229-0015.yml .github/workflows/append-card-20261229-0415.yml || true
+          git commit -m 'Remove one-shot append workflows for 29 Dec cards' || echo 'nothing to commit'
+          git push || echo 'push failed'
