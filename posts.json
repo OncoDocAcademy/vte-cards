@@ -395,9 +395,11 @@
    "id": "2026-12-29-esaic-2024-pregnancy-postpartum-prophylaxis",
    "caption": "Pregnancy and postpartum: assess VTE risk, dose LMWH (ESAIC 2024, Chapter 9).\n- All pregnant patients: educate on VTE symptoms and signs; update risk assessment before surgery and postpartum, any delivery mode (Grade 1C).\n- Caesarean: prophylaxis except elective caesarean in low-risk patients; at least 6 weeks if high risk, at least 7 days otherwise (Grade 1C).\n- Non-obstetric surgery: prophylaxis when it means bed rest until full mobility (Grade 1C).\n- BMI > 40 kg/m2: suggest weight-adjusted LMWH (Grade 2C). Prior VTE: recommend low- or intermediate-dose LMWH (Grade 2B).\n- Compression stockings: can be used during and after surgery, at least until ambulation; no evidence they prevent VTE.\nSource: En-Asseri M, et al. ESAIC 2024, Chapter 9: Surgery during pregnancy and the immediate postpartum period. Eur J Anaesthesiol 2024;41(8):604-606. doi:10.1097/EJA.0000000000002028. PMID: 38957027. Current version. Verified 29 Dec 2026.\nDo you update VTE risk post-delivery?\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?id=1AW7QqsJqFarB25ggSpOjLay_Hr-Bxf48&export=download",
-   "posted": false,
+   "posted": true,
    "source": "guidelines",
-   "slot": "2026-12-29T16:15:00+03:00"
+   "slot": "2026-12-29T16:15:00+03:00",
+   "posted_at": "2026-12-29T13:15:14Z",
+   "message_id": 81
   },
   {
    "id": "2026-12-29-esaic-2024-obese-surgery-higher-dose-10-days",
