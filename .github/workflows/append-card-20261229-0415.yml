@@ -26,7 +26,7 @@ jobs:
           def put(path, payload):
               req = urllib.request.Request(API + path, data=json.dumps(payload).encode(), method='PUT', headers=dict(H, **{'Content-Type': 'application/json'}))
               return json.load(urllib.request.urlopen(req))
-          entry = json.loads(base64.b64decode('ENTRYB64PLACEHOLDER').decode('utf-8'))
+          entry = json.loads(base64.b64decode('eyJpZCI6ICIyMDI2LTEyLTI5LWVzYWljLTIwMjQtb2Jlc2Utc3VyZ2VyeS1oaWdoZXItZG9zZS0xMC1kYXlzIiwgImNhcHRpb24iOiAiT2Jlc2Ugc3VyZ2ljYWwgcGF0aWVudDogaGlnaGVyIGRvc2VzLCAxMCBkYXlzIChFU0FJQyAyMDI0LCBDaGFwdGVyIDEwKS5cbi0gSGlnaCBWVEUgcmlzaywgbG93IGJsZWVkaW5nIHJpc2s6IHJlY29tbWVuZCBMTVdILCBVRkggb3IgZm9uZGFwYXJpbnV4IG92ZXIgbm8gcHJvcGh5bGF4aXMgKEdyYWRlIDFCKTsgc3VnZ2VzdCBMTVdIIG92ZXIgVUZIIG9yIERPQUNzIChHcmFkZSAyQykuXG4tIERvc2U6IHN1Z2dlc3QgaGlnaGVyIGRvc2VzIG9mIExNV0gsIFVGSCBvciBmb25kYXBhcmludXgsIHBhcnRpY3VsYXJseSBhdCBCTUkgPjQwIG9yIHdlaWdodCA+MTUwIGtnIChHcmFkZSAyQik7IHN1Z2dlc3QgYWdhaW5zdCByb3V0aW5lIGFudGktWGEgbW9uaXRvcmluZyAoR3JhZGUgMkMpLlxuLSBIaWdoIGJsZWVkaW5nIHJpc2s6IHN1Z2dlc3QgbWVjaGFuaWNhbCBtZXRob2RzIG92ZXIgbm9uZSAoR3JhZGUgMkMpOyBzdWdnZXN0IExNV0ggcGx1cyBtZWNoYW5pY2FsIG1ldGhvZHMgb3ZlciBtZWNoYW5pY2FsIGFsb25lIChHcmFkZSAyQSkuXG4tIER1cmF0aW9uOiBhdCBoaWdoIFZURSByaXNrLCByZWNvbW1lbmQgZXh0ZW5kaW5nIHBoYXJtYWNvbG9naWNhbCBwcm9waHlsYXhpcyBmb3IgYXQgbGVhc3QgMTAgZGF5cyBvdmVyIGhvc3BpdGFsIHN0YXkgYWxvbmUgKEdyYWRlIDFDKS5cblNvdXJjZTogQXJjZWx1cyBKSSwgZXQgYWwuIEVTQUlDIDIwMjQsIENoYXB0ZXIgMTA6IFN1cmdlcnkgaW4gdGhlIG9iZXNlIHBhdGllbnQuIEV1ciBKIEFuYWVzdGhlc2lvbCAyMDI0OzQxKDgpOjYwNy02MTEuIGRvaToxMC4xMDk3L0VKQS4wMDAwMDAwMDAwMDAyMDAwLiBQTUlEOiAzODk1NzAyOC4gQ3VycmVudCB2ZXJzaW9uIChWVEUgZXhjbHVkZXMgcG9ydG9tZXNlbnRlcmljIHRocm9tYm9zaXMpLiBWZXJpZmllZCAyOSBEZWMgMjAyNi5cbkRvIHlvdSB1c2UgaGlnaGVyLWRvc2UgTE1XSCBhdCBCTUkgPjQwP1xuXG5BbGwgbGlua3M6IGh0dHBzOi8vb25jb2RvY2FjYWRlbXkuZ2l0aHViLmlvLyIsICJpbWFnZV91cmwiOiAiaHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL3VjP2lkPTFZbExfVDEtZU4tb0dKQ0N1aUJ2TUF5Yzd1UGRrbGphQSZleHBvcnQ9ZG93bmxvYWQiLCAicG9zdGVkIjogZmFsc2UsICJzb3VyY2UiOiAiZ3VpZGVsaW5lcyIsICJzbG90IjogIjIwMjYtMTItMzBUMTA6MTU6MDArMDM6MDAifQ==').decode('utf-8'))
           cur = get('posts.json')
           data = json.loads(base64.b64decode(cur['content']).decode('utf-8'))
           if not any(p.get('id') == entry['id'] for p in data['posts']):
@@ -36,7 +36,7 @@ jobs:
               print('posts updated', r.get('commit', {}).get('sha'))
           else:
               print('entry already present')
-          jentry = json.loads(base64.b64decode('JENTRYB64PLACEHOLDER').decode('utf-8'))
+          jentry = json.loads(base64.b64decode('eyJkb2kiOiAiMTAuMTA5Ny9FSkEuMDAwMDAwMDAwMDAwMjAwMCIsICJwbWlkIjogIjM4OTU3MDI4IiwgImNhcmRfaWQiOiAiMjAyNi0xMi0yOS1lc2FpYy0yMDI0LW9iZXNlLXN1cmdlcnktaGlnaGVyLWRvc2UtMTAtZGF5cyIsICJ0aXRsZSI6ICJFdXJvcGVhbiBndWlkZWxpbmVzIG9uIHBlcmktb3BlcmF0aXZlIHZlbm91cyB0aHJvbWJvZW1ib2xpc20gcHJvcGh5bGF4aXM6IGZpcnN0IHVwZGF0ZS4gQ2hhcHRlciAxMDogU3VyZ2VyeSBpbiB0aGUgb2Jlc2UgcGF0aWVudCIsICJqb3VybmFsIjogIkV1ciBKIEFuYWVzdGhlc2lvbCIsICJkYXRlIjogIjIwMjYtMTItMjkifQ==').decode('utf-8'))
           jc = get('journal-used.json')
           jraw = base64.b64decode(jc['content']).decode('utf-8')
           jdata = json.loads(jraw)
