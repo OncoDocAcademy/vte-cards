@@ -18,6 +18,7 @@ jobs:
           python3 - <<'PY'
           import json
           entry = {"id": "2026-12-30-ash-2019-gynaecological-surgery-prophylaxis", "caption": "Major gynaecological surgery: drug prophylaxis, LMWH or UFH (ASH 2019).\n- ASH suggests drug prophylaxis over none in major gynaecological surgery (Recommendation 29; conditional, very low certainty).\n- Gain: mortality RR 0.75 (0.61-0.93), 4 fewer (1-7) deaths per 1000; symptomatic PE RR 0.48 (0.26-0.88), 2 fewer (0-3) per 1000 higher-risk.\n- Harm: major bleeding RR 1.24 (0.87-1.77), 6 more (3 fewer to 20 more) per 1000.\n- Drug (Recommendation 30, conditional, very low certainty): LMWH or UFH; little or no difference in mortality (RR 1.03, 0.89-1.18) or major bleeding (RR 0.97, 0.78-1.20).\n- Limits: very low certainty; most trial data not specific to gynaecological surgery.\nSource: Anderson DR, et al. ASH 2019 guideline, prevention of VTE in surgical hospitalized patients. Blood Adv 2019;3(23):3898-3944. doi:10.1182/bloodadvances.2019000975. PMID: 31794602. Current version. Verified 30 Dec 2026.\nWhich drug does your unit use after major gynaecological surgery?\n\nAll links: https://oncodocacademy.github.io/", "image_url": "https://drive.google.com/uc?id=1StNQU89Prjx8yK144WurVSqDH-O0u_6p&export=download", "posted": false, "source": "guidelines", "slot": "2026-12-31T10:15:00+03:00"}
+          entry['posted'] = False
           p = json.load(open('posts.json', encoding='utf-8'))
           assert p['posts'][-1]['id'] != entry['id']
           p['posts'].append(entry)
