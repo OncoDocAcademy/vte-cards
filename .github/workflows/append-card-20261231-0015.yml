@@ -1,0 +1,54 @@
+name: append-card-20261231-0015
+on:
+  push:
+    paths:
+      - .github/workflows/append-card-20261231-0015.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Append card entry to posts.json and journal-used.json and remove this workflow
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, urllib.request
+          REPO = os.environ['GITHUB_REPOSITORY']
+          TOKEN = os.environ['GITHUB_TOKEN']
+          API = 'https://api.github.com/repos/' + REPO + '/contents/'
+          H = {'Authorization': 'Bearer ' + TOKEN, 'Accept': 'application/vnd.github+json', 'User-Agent': 'pally-bot'}
+          def get(path):
+              return json.load(urllib.request.urlopen(urllib.request.Request(API + path, headers=H)))
+          def put(path, payload):
+              req = urllib.request.Request(API + path, data=json.dumps(payload).encode(), method='PUT', headers=dict(H, **{'Content-Type': 'application/json'}))
+              return json.load(urllib.request.urlopen(req))
+          def delete(path, payload):
+              req = urllib.request.Request(API + path, data=json.dumps(payload).encode(), method='DELETE', headers=dict(H, **{'Content-Type': 'application/json'}))
+              return json.load(urllib.request.urlopen(req))
+          entry = json.loads(base64.b64decode('eyJpZCI6ICIyMDI2LTEyLTMxLWFzaC0yMDE5LW1ham9yLXN1cmdlcnktZHVyYXRpb24tdGltaW5nIiwgImNhcHRpb24iOiAiTWFqb3Igc3VyZ2VyeTogaG93IGxvbmcsIGFuZCB3aGVuLCB0byBnaXZlIFZURSBwcm9waHlsYXhpcyAoQVNIIDIwMTkpLlxuLSBEdXJhdGlvbjogQVNIIHN1Z2dlc3RzIGV4dGVuZGVkIG92ZXIgc2hvcnQtdGVybSBkcnVnIHByb3BoeWxheGlzIChjb25kaXRpb25hbCwgdmVyeSBsb3cgY2VydGFpbnR5KTogYmV5b25kIDMgd2Vla3MgKDE54oCTNDIgZGF5cykgdnMgdXAgdG8gMiB3ZWVrcyAoNOKAkzE0IGRheXMpLlxuLSBHYWluOiBzeW1wdG9tYXRpYyBQRSBSUiAwLjQ0ICgwLjIy4oCTMC44NSksIDQgZmV3ZXIgKDHigJM2KSBwZXIgMTAwMCBhdCAwLjglIGJhc2VsaW5lOyBwcm94aW1hbCBEVlQgUlIgMC4zMCAoMC4yMeKAkzAuNDIpLCAxMiBmZXdlciAoMTDigJMxMykgcGVyIDEwMDAgYXQgMS42JS5cbi0gSGFybTogbWFqb3IgYmxlZWRpbmcgUlIgMS4wMCAoMC41OeKAkzEuNzApLCAwIGZld2VyICgzIGZld2VyIHRvIDYgbW9yZSkgcGVyIDEwMDAuXG4tIFRpbWluZzogZWFybHkgb3IgZGVsYXllZCwgYm90aCBzdWdnZXN0ZWQ7IDEyIGggaXMgYW4gYXJiaXRyYXJ5IGN1dC1vZmYgKHZlcnkgbG93IGNlcnRhaW50eSkuIE1vcnRhbGl0eSBSUiAxLjU3ICgwLjc34oCTMy4xOSksIG1ham9yIGJsZWVkaW5nIFJSIDEuNjMgKDAuODHigJMzLjI5KS5cblNvdXJjZTogQW5kZXJzb24gRFIsIGV0IGFsLiBCbG9vZCBBZHYuIDIwMTk7MygyMyk6Mzg5OC0zOTQ0LiBkb2k6MTAuMTE4Mi9ibG9vZGFkdmFuY2VzLjIwMTkwMDA5NzUuIFBNSUQ6IDMxNzk0NjAyLiBBU0ggMjAxOSwgY3VycmVudDsgcmV2aWV3ZWQgYW5udWFsbHkuIFZlcmlmaWVkIDMxIERlY2VtYmVyIDIwMjYuXG5Ib3cgbG9uZyBkbyB5b3UgY29udGludWUgcHJvcGh5bGF4aXMgYWZ0ZXIgbWFqb3Igc3VyZ2VyeT8gRG9lcyB5b3VyIHVuaXQgdXNlIGEgMTItaG91ciBydWxlP1xuXG5BbGwgbGlua3M6IGh0dHBzOi8vb25jb2RvY2FjYWRlbXkuZ2l0aHViLmlvLyIsICJpbWFnZV91cmwiOiAiaHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL3VjP2lkPTE0U2FiUEl1d3FxYklqS1ZfZmVQM1IzN09CTmlocFlEaSZleHBvcnQ9ZG93bmxvYWQiLCAicG9zdGVkIjogZmFsc2UsICJzb3VyY2UiOiAiZ3VpZGVsaW5lcyIsICJzbG90IjogIjIwMjYtMTItMzFUMTY6MTU6MDArMDM6MDAifQ==').decode('utf-8'))
+          cur = get('posts.json')
+          data = json.loads(base64.b64decode(cur['content']).decode('utf-8'))
+          if not any(p.get('id') == entry['id'] for p in data['posts']):
+              data['posts'].append(entry)
+              text = json.dumps(data, ensure_ascii=False, indent=1) + '\n'
+              r = put('posts.json', {'message': 'Add card: ' + entry['id'], 'content': base64.b64encode(text.encode()).decode(), 'sha': cur['sha']})
+              print('updated', r.get('commit', {}).get('sha'))
+          else:
+              print('entry already present')
+          jentry = json.loads(base64.b64decode('eyJkb2kiOiIxMC4xMTgyL2Jsb29kYWR2YW5jZXMuMjAxOTAwMDk3NSIsInBtaWQiOiIzMTc5NDYwMiIsImNhcmRfaWQiOiIyMDI2LTEyLTMxLWFzaC0yMDE5LW1ham9yLXN1cmdlcnktZHVyYXRpb24tdGltaW5nIiwidGl0bGUiOiJBbWVyaWNhbiBTb2NpZXR5IG9mIEhlbWF0b2xvZ3kgMjAxOSBndWlkZWxpbmVzIGZvciBtYW5hZ2VtZW50IG9mIHZlbm91cyB0aHJvbWJvZW1ib2xpc206IHByZXZlbnRpb24gb2YgdmVub3VzIHRocm9tYm9lbWJvbGlzbSBpbiBzdXJnaWNhbCBob3NwaXRhbGl6ZWQgcGF0aWVudHMiLCJqb3VybmFsIjoiQmxvb2QgQWR2IiwiZGF0ZSI6IjIwMjYtMTItMzEifQ==').decode('utf-8'))
+          jcur = get('journal-used.json')
+          jdata = json.loads(base64.b64decode(jcur['content']).decode('utf-8'))
+          if not any(p.get('card_id') == jentry['card_id'] for p in jdata):
+              jdata.append(jentry)
+              jtext = json.dumps(jdata, ensure_ascii=False, separators=(',', ':'))
+              r2 = put('journal-used.json', {'message': 'Record journal use: ' + jentry['card_id'], 'content': base64.b64encode(jtext.encode()).decode(), 'sha': jcur['sha']})
+              print('journal updated', r2.get('commit', {}).get('sha'))
+          else:
+              print('journal entry already present')
+          wf = get('.github/workflows/append-card-20261231-0015.yml')
+          r3 = delete('.github/workflows/append-card-20261231-0015.yml', {'message': 'Remove one-shot append workflow', 'sha': wf['sha']})
+          print('workflow removed', r3.get('commit', {}).get('sha'))
+          PY
