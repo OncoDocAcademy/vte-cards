@@ -427,7 +427,9 @@
    "image_url": "https://drive.google.com/uc?id=1StNQU89Prjx8yK144WurVSqDH-O0u_6p&export=download",
    "source": "guidelines",
    "slot": "2026-12-31T10:15:00+03:00",
-   "posted": false
+   "posted": true,
+   "posted_at": "2026-12-31T07:18:05Z",
+   "message_id": 88
   },
   {
    "id": "2026-12-31-ash-2019-major-surgery-duration-timing",
