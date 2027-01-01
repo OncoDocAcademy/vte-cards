@@ -455,9 +455,11 @@
    "id": "2027-01-01-factor-xi-icu-prophylaxis",
    "caption": "Factor XI/XIa inhibitors for ICU VTE prophylaxis: promising biology, no direct ICU evidence yet.\n- Rationale: FXI/XIa inhibition targets thrombin amplification while preserving haemostasis; early-phase postoperative VTE trials showed effective thromboprophylaxis with favourable bleeding, but efficacy varied across thrombotic phenotypes.\n- Already approved, not for ICU VTE: asundexian is the first FDA-approved FXIa inhibitor, for secondary stroke prevention in selected high-risk patients.\n- In the ICU: direct evidence remains absent; authors propose a framework separating prophylactic from therapeutic use, and flag ECMO, RRT and intravascular devices.\n- Open questions: agent choice, dosing, monitoring and reversibility need dedicated ICU trials.\nSource: Meade-Aguilar JA, et al. Chest. Published online 28 Dec 2026. doi:10.1016/j.chest.2026.12.032; PMID 43250765. Narrative review, abstract only. Verified 1 Jan 2027.\n\nAll links: https://oncodocacademy.github.io/",
    "image_url": "https://drive.google.com/uc?id=1A0t2UGEqIZtEOjXxQvH61PjSEG2hQt-O&export=download",
-   "posted": false,
+   "posted": true,
    "source": "journal",
-   "slot": "2027-01-01T16:15:00+03:00"
+   "slot": "2027-01-01T16:15:00+03:00",
+   "posted_at": "2027-01-01T21:18:05Z",
+   "message_id": 93
   },
   {
    "id": "2027-01-01-radical-prostatectomy-ash-2019",
