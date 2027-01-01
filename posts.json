@@ -456,6 +456,13 @@
    "posted": false,
    "source": "journal",
    "slot": "2027-01-01T16:15:00+03:00"
+  },
+  {
+   "id": "2027-01-01-radical-prostatectomy-ash-2019",
+   "caption": "Radical prostatectomy: ASH 2019 suggests against routine pharmacological VTE prophylaxis.\n- Rec 23: suggests against pharmacological prophylaxis (conditional, very low certainty); average patient was robotic, with no or limited node dissection.\n- Rec 23 remark: extended node dissection and/or open radical prostatectomy may carry higher VTE risk and may benefit.\n- Rec 24: if prophylaxis is used, LMWH or UFH (conditional, very low certainty); bleeding similar (RR 0.97, 95% CI 0.78-1.20).\n- Trade-off: probably no reduction in symptomatic PE (RR 0.48; 0 fewer per 1000); possibly more major bleeding (RR 1.24; 6 more per 1000, 3 fewer to 20 more).\nSource: Anderson DR, et al. American Society of Hematology 2019 guidelines for management of venous thromboembolism: prevention of venous thromboembolism in surgical hospitalized patients. Blood Adv. 2019;3(23):3898-3944. doi:10.1182/bloodadvances.2019000975; PMID 31794602. Current; verified 1 Jan 2027.\n\nAll links: https://oncodocacademy.github.io/",
+   "image_url": "https://drive.google.com/uc?id=1LCpm92la5SbeA3j0sI3LyLlYiexIHlRJ&export=download",
+   "posted": false,
+   "source": "guidelines"
   }
  ]
 }
